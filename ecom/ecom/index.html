@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172b4d">
+<title>Shopping — Everyday shopping, made easy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<svg class="icon-sprite" aria-hidden="true" focusable="false">
+  <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></symbol>
+  <symbol id="icon-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2 3h2l2.5 12.5a2 2 0 0 0 2 1.5h9a2 2 0 0 0 2-1.6L21 8H5"></path></symbol>
+  <symbol id="icon-tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V4h9l8.6 6.6a2 2 0 0 1 0 2.8Z"></path><circle cx="7.5" cy="8" r="1"></circle></symbol>
+  <symbol id="icon-percent" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="m8 16 8-8"></path><circle cx="8.5" cy="8.5" r="1"></circle><circle cx="15.5" cy="15.5" r="1"></circle></symbol>
+  <symbol id="icon-gift" viewBox="0 0 24 24"><path d="M3 10h18v11H3zM2 6h20v4H2zM12 6v15"></path><path d="M12 6H8.5a2.5 2.5 0 1 1 2.5-2.5V6Zm0 0h3.5a2.5 2.5 0 1 0-2.5-2.5V6Z"></path></symbol>
+  <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path></symbol>
+  <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"></path></symbol>
+  <symbol id="icon-shirt" viewBox="0 0 24 24"><path d="m8 4 4 2 4-2 5 3-2.5 4-2.5-1v10H8V10l-2.5 1L3 7l5-3Z"></path><path d="m10 5 2 3 2-3"></path></symbol>
+  <symbol id="icon-kurti" viewBox="0 0 24 24"><path d="m8 3 4 2 4-2 4 3-2 4-2-1 1 12H7L8 9l-2 1-2-4 4-3Z"></path><path d="M10 5h4M12 7v5m-2 1h4m-4 2h4"></path></symbol>
+  <symbol id="icon-kids" viewBox="0 0 24 24"><path d="m8 5 4 2 4-2 4 3-2 4-2-1v9H8v-9l-2 1-2-4 4-3Z"></path><path d="m12 8 .7 1.4 1.5.2-1.1 1.1.3 1.5-1.4-.7-1.4.7.3-1.5-1.1-1.1 1.5-.2L12 8Z"></path></symbol>
+  <symbol id="icon-sneaker" viewBox="0 0 24 24"><path d="M3 15c2.4 0 4.2-1.2 5.1-4l1.7 1.3c1.6 1.2 3.1 1.8 5.2 2.2l4.3.8A2.2 2.2 0 0 1 21 17.5V20H4a2 2 0 0 1-2-2v-3h1Z"></path><path d="m8 13 2 1m1-1 2 1"></path></symbol>
+  <symbol id="icon-headphones" viewBox="0 0 24 24"><path d="M3 13v-2a9 9 0 0 1 18 0v2"></path><rect x="3" y="12" width="4" height="8" rx="2"></rect><rect x="17" y="12" width="4" height="8" rx="2"></rect></symbol>
+  <symbol id="icon-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M10 5h4m-3 14h2"></path></symbol>
+  <symbol id="icon-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="1"></rect><path d="M2 20h20l-2-4H4l-2 4Z"></path></symbol>
+  <symbol id="icon-sparkle" viewBox="0 0 24 24"><path d="m12 2 1.8 7.2L21 12l-7.2 1.8L12 21l-1.8-7.2L3 12l7.2-2.8L12 2Z"></path><path d="m19 2 .7 2.3L22 5l-2.3.7L19 8l-.7-2.3L16 5l2.3-.7L19 2Z"></path></symbol>
+</svg>
+<header class="site-header">
+  <div class="top">
+    <a href="#home" class="logo" aria-label="shop home">shopping</a>
+    <form id="searchForm" class="search" role="search">
+      <label class="sr-only" for="searchCategory">Search category</label>
+      <select id="searchCategory" aria-label="Search category">
+        <option value="All">All</option>
+        <option>Mobiles</option><option>Laptops</option><option>Electronics</option>
+        <option>Men</option><option>Women</option><option>Kids</option>
+        <option>Home</option><option>Books</option><option>Sports</option>
+        <option>Beauty</option><option>Today's Deals</option>
+      </select>
+      <label class="sr-only" for="q">Search products</label>
+      <input id="q" type="search" placeholder="Search for products, brands and more" autocomplete="off">
+      <!-- Optional voice-search controls; hidden automatically when unsupported. -->
+      <label class="sr-only" for="voiceLanguage">Voice search language</label>
+      <select id="voiceLanguage" class="voice-language" aria-label="Voice search language" hidden>
+        <option value="en-IN">EN</option><option value="ta-IN">தமிழ்</option>
+      </select>
+      <button id="voiceSearch" class="voice-search" type="button" aria-label="Search by voice" aria-pressed="false" title="Search by voice" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"></rect><path d="M5 10v2a7 7 0 0 0 14 0v-2m-7 9v3m-4 0h8"></path></svg>
+      </button>
+      <span id="voiceStatus" class="voice-status" role="status" aria-live="polite" hidden>Listening...</span>
+      <button type="submit" aria-label="Search">⌕</button>
+      <div id="searchSuggestions" class="suggestions" role="listbox" hidden></div>
+    </form>
+    <div class="header-actions">
+      <a id="cartLink" class="cart-link" href="#cart" aria-label="Cart">
+        <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"></path></svg>
+        <span class="action-label">Cart</span><b id="cartCount">0</b>
+      </a>
+      <a class="header-link" href="#orders" aria-label="Orders">
+        <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4-9-4Z"></path><path d="M3 7v10l9 4 9-4V7M12 11v10"></path></svg>
+        <span class="action-label">Orders</span>
+      </a>
+      <button id="wishlistBtn" class="header-link" type="button" aria-label="Wishlist">
+        <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path></svg>
+        <span class="action-label">Wishlist</span><b id="wishlistCount" hidden>0</b>
+      </button>
+      <!-- Theme preference toggle. -->
+      <button id="themeToggle" class="header-link theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="action-icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path></svg>
+        <svg class="action-icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+      </button>
+      <div id="accountMenuWrap" class="account-menu-wrap">
+        <button id="authBtn" class="header-link" type="button" aria-label="Login" aria-haspopup="menu" aria-expanded="false" aria-controls="accountDropdown">
+          <svg id="authIcon" class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>
+          <img id="authAvatar" class="account-avatar" alt="" hidden>
+          <span id="authLabel" class="action-label">Login</span>
+        </button>
+        <div id="accountDropdown" class="account-dropdown" role="menu" aria-labelledby="authBtn" hidden></div>
+      </div>
+    </div>
+  </div>
+  <nav id="categoryNav" class="category-nav" aria-label="Shop categories"></nav>
+</header>
+
+<main id="main">
+  <!-- Home page: promotions, departments and shoppable product rails. -->
+  <section id="view-home" class="page-view" hidden>
+    <div class="hero-carousel" id="heroCarousel" role="region" aria-roledescription="carousel" aria-live="off" aria-label="Featured offers" tabindex="0">
+      <div class="hero-track" id="heroTrack">
+        <article class="hero-slide slide-fashion" data-slide="0">
+          <div class="hero-pattern" aria-hidden="true">
+            <svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-bag"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-cart"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-tag"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-percent"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-gift"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-heart"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-star"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-shirt"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-sneaker"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-headphones"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-phone"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-laptop"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-sparkle"></use></svg>
+          </div>
+          <div class="hero-copy"><span class="eyebrow">Fresh finds for your everyday</span><h1>Trending fashion<br>under ₹999</h1><p>Easy fits, feel-good fabrics and new-season favourites.</p><a class="button button-light" href="#shop" data-category="Women">Shop fashion</a></div>
+          <div class="hero-art" aria-hidden="true">✦<span>STYLE<br>EDIT</span></div>
+        </article>
+        <article class="hero-slide slide-mobile" data-slide="1">
+          <div class="hero-pattern" aria-hidden="true">
+            <svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-bag"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-cart"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-tag"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-percent"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-gift"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-heart"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-star"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-shirt"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-sneaker"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-headphones"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-phone"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-laptop"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-sparkle"></use></svg>
+          </div>
+          <div class="hero-copy"><span class="eyebrow">Upgrade without overspending</span><h1>Mobiles from<br>₹7,999</h1><p>Popular picks, student-ready prices and great everyday specs.</p><a class="button button-light" href="#shop" data-category="Mobiles">Explore mobiles</a></div>
+          <div class="hero-art" aria-hidden="true">▯<span>SMART<br>DEALS</span></div>
+        </article>
+        <article class="hero-slide slide-college" data-slide="2">
+          <div class="hero-pattern" aria-hidden="true">
+            <svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-bag"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-cart"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-tag"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-percent"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-gift"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-heart"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-star"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-shirt"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-sneaker"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-headphones"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-phone"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-laptop"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-sparkle"></use></svg>
+          </div>
+          <div class="hero-copy"><span class="eyebrow">A smarter start to the semester</span><h1>Back to college<br>deals</h1><p>Study essentials, backpacks and tech for less.</p><a class="button button-light" href="#shop" data-category="Books">Shop student picks</a></div>
+          <div class="hero-art" aria-hidden="true">✎<span>READY<br>TO LEARN</span></div>
+        </article>
+        <article class="hero-slide slide-delivery" data-slide="3">
+          <div class="hero-pattern" aria-hidden="true"><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-gift"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-cart"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-sparkle"></use></svg></div>
+          <div class="hero-copy"><span class="eyebrow">More value in every order</span><h1>Free delivery<br>above ₹499</h1><p>Find everyday favourites and enjoy delivery on us.</p><a class="button button-light" href="#shop" data-category="Today's Deals">Shop today's deals</a></div>
+          <div class="hero-art" aria-hidden="true">✦<span>DELIVERED<br>WITH CARE</span></div>
+        </article>
+        <article class="hero-slide slide-arrivals" data-slide="4">
+          <div class="hero-pattern" aria-hidden="true"><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-shirt"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-heart"></use></svg><svg class="hero-doodle" viewBox="0 0 24 24"><use href="#icon-star"></use></svg></div>
+          <div class="hero-copy"><span class="eyebrow">New season, new favourites</span><h1>Kids' new<br>arrivals</h1><p>Fresh styles and everyday favourites for little ones.</p><a class="button button-light" href="#shop" data-category="Kids">Shop kids' arrivals</a></div>
+          <div class="hero-art" aria-hidden="true">✧<span>JUST<br>ARRIVED</span></div>
+        </article>
+      </div>
+      <button class="carousel-arrow prev" type="button" data-carousel="prev" aria-label="Previous offer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button>
+      <button class="carousel-arrow next" type="button" data-carousel="next" aria-label="Next offer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+      <div id="carouselDots" class="carousel-dots" role="group" aria-label="Choose offer"></div>
+      <div class="carousel-progress" aria-hidden="true"><span id="carouselProgress"></span></div>
+    </div>
+
+    <section class="department-section">
+      <div class="section-heading"><div><p class="eyebrow">Find your fit</p><h2>Shop by style</h2></div></div>
+      <div class="department-tiles">
+        <button class="department-tile men-tile" type="button" data-category="Men">
+          <span class="department-icon-badge"><svg class="department-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-shirt"></use></svg></span>
+          <span class="department-copy"><strong>Men</strong><small>T-shirts, Jeans, Footwear</small><span class="department-cta">Shop now <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></span></span>
+        </button>
+        <button class="department-tile women-tile" type="button" data-category="Women">
+          <span class="department-icon-badge"><svg class="department-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-kurti"></use></svg></span>
+          <span class="department-copy"><strong>Women</strong><small>Kurtas, Sarees, Handbags</small><span class="department-cta">Shop now <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></span></span>
+        </button>
+        <button class="department-tile kids-tile" type="button" data-category="Kids">
+          <span class="department-icon-badge"><svg class="department-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-kids"></use></svg></span>
+          <span class="department-copy"><strong>Kids</strong><small>Clothing, Toys, Footwear</small><span class="department-cta">Shop now <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></span></span>
+        </button>
+      </div>
+    </section>
+    <div id="homeRows"></div>
+  </section>
+
+  <!-- Category and search results page. -->
+  <section id="view-shop" class="page-view" hidden>
+    <div id="departmentShowcase" class="department-page" hidden></div>
+    <div class="listing-heading">
+      <div><p class="eyebrow">Curated for you</p><h1 id="listingTitle">All products</h1><span id="resultCount" class="result-count"></span></div>
+      <div class="listing-controls">
+        <button id="filterToggle" class="button button-outline filter-toggle" type="button">☷ Filters</button>
+        <label class="sort-control">Sort by
+          <select id="fSort">
+            <option value="featured">Featured</option><option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option><option value="rating">Customer rating</option>
+            <option value="new">Newest</option><option value="discount">Discount</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div id="subcategoryNav" class="subcategory-nav" hidden></div>
+    <div id="activeFilters" class="active-filters" hidden></div>
+    <div id="filterShade" class="filter-shade" hidden></div>
+    <div class="shop-layout">
+      <aside id="filterSidebar" class="filter-sidebar" aria-label="Product filters">
+        <div class="filter-head"><h2>Filters</h2><button id="clearFilters" class="text-button" type="button">Clear all</button></div>
+        <label class="filter-label">Price range (₹)
+          <div class="range-inputs"><input id="priceMin" type="number" min="0" placeholder="Min"><span>to</span><input id="priceMax" type="number" min="0" placeholder="Max"></div>
+        </label>
+        <label class="check-row"><input id="ratingFilter" type="checkbox"> Customer rating 4★ &amp; above</label>
+        <label class="filter-label">Discount
+          <select id="discountFilter"><option value="0">Any discount</option><option value="10">10% and above</option><option value="20">20% and above</option><option value="30">30% and above</option><option value="40">40% and above</option></select>
+        </label>
+        <label class="filter-label">Brand<select id="brandFilter"><option value="">All brands</option></select></label>
+        <label class="filter-label">Gender<select id="genderFilter"><option value="">All</option><option>Men</option><option>Women</option><option>Kids</option><option>Unisex</option></select></label>
+        <label class="filter-label">Size<select id="sizeFilter"><option value="">All sizes</option></select></label>
+        <label class="filter-label">Condition<select id="fCond"><option value="">New and used</option><option>New</option><option>Used</option></select></label>
+        <button id="applyFilters" class="button button-primary filter-apply" type="button">Show products</button>
+      </aside>
+      <div id="grid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Full product detail page. -->
+  <section id="view-product" class="page-view" hidden><div id="productPage"></div></section>
+
+  <!-- Full cart page with a separate saved-for-later list. -->
+  <section id="view-cart" class="page-view" hidden>
+    <div class="page-title"><p class="eyebrow">Your picks, together</p><h1>Shopping cart</h1></div>
+    <div class="cart-layout">
+      <div class="cart-main">
+        <p id="deliveryNotice" class="delivery-notice"></p>
+        <div id="cartLines"></div>
+        <div id="savedLaterSection" class="saved-later-section"><h2>Saved for later</h2><div id="savedLaterList"></div></div>
+      </div>
+      <aside id="cartSummary" class="summary-card"></aside>
+    </div>
+  </section>
+
+  <!-- Three-step checkout page. -->
+  <section id="view-checkout" class="page-view" hidden>
+    <div class="page-title"><p class="eyebrow">Almost yours</p><h1>Secure checkout</h1></div>
+    <div class="checkout-layout">
+      <div class="checkout-main">
+        <ol class="checkout-steps" aria-label="Checkout progress">
+          <li data-step-indicator="1">1 <span>Address</span></li><li data-step-indicator="2">2 <span>Payment</span></li><li data-step-indicator="3">3 <span>Review</span></li>
+        </ol>
+        <form id="checkoutForm" class="checkout-form" novalidate>
+          <section data-checkout-step="1">
+            <h2>Delivery address</h2>
+            <label>Full name<input name="name" autocomplete="name" required></label>
+            <label>Phone number<input name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" title="Enter a 10-digit mobile number" required></label>
+            <label>Address<textarea name="address" rows="3" autocomplete="street-address" required></textarea></label>
+            <label>Pincode<input name="pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></label>
+            <button class="button button-primary" type="button" data-checkout-next>Continue to payment</button>
+          </section>
+          <section data-checkout-step="2" hidden>
+            <h2>Payment method</h2>
+            <label>Choose payment
+              <select name="pay" required><option value="">Select a payment method</option><option>Cash on delivery</option><option>UPI (demo)</option><option>Card (demo)</option></select>
+            </label>
+            <div class="checkout-actions"><button class="button button-outline" type="button" data-checkout-back>Back</button><button class="button button-primary" type="button" data-checkout-next>Review order</button></div>
+          </section>
+          <section data-checkout-step="3" hidden>
+            <h2>Review your order</h2><div id="checkoutReview"></div>
+            <div class="checkout-actions"><button class="button button-outline" type="button" data-checkout-back>Back</button><button class="button button-primary" type="button" id="placeOrderBtn">Place order</button></div>
+          </section>
+        </form>
+      </div>
+      <aside id="checkoutSummary" class="summary-card"></aside>
+    </div>
+  </section>
+
+  <section id="view-confirmation" class="page-view" hidden>
+    <div id="confirmationContent" class="confirmation-card"></div>
+  </section>
+
+  <section id="view-wishlist" class="page-view" hidden>
+    <div class="page-title"><p class="eyebrow">Keep the good ones close</p><h1>Your wishlist</h1></div>
+    <div id="wishlistGrid" class="product-grid"></div>
+  </section>
+
+  <!-- Existing seller flow, adapted to the expanded category list. -->
+  <section id="view-sell" class="page-view" hidden>
+    <div class="page-title"><p class="eyebrow">Pass it on</p><h1>Sell on shop</h1></div>
+    <div class="two-col">
+      <form id="sellForm" class="panel">
+        <h2>List a product</h2>
+        <label>Title<input name="title" required maxlength="70" placeholder="e.g. Samsung Galaxy M31, 6GB"></label>
+        <div class="row"><label>Category<select name="category" id="sellCat"></select></label><label>Condition<select name="condition"><option>New</option><option>Used</option></select></label></div>
+        <div class="row"><label>Price (₹)<input name="price" type="number" min="1" required></label><label>Quantity<input name="stock" type="number" min="1" value="1" required></label></div>
+        <label>Description<textarea name="desc" rows="3" required maxlength="400" placeholder="Age, condition, what's in the box…"></textarea></label>
+        <label>Photo (optional)<input name="image" type="file" accept="image/*"></label>
+        <button class="button button-primary" type="submit">Publish listing</button>
+      </form>
+      <div class="panel"><h2>Your listings</h2><div id="myListings"></div></div>
+    </div>
+  </section>
+
+  <section id="view-orders" class="page-view" hidden>
+    <div class="page-title"><p class="eyebrow">Good to see you again</p><h1>Your orders</h1></div>
+    <div id="orderList" class="orders-list"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="#home" class="logo">shopping</a>
+    <div><strong>Shop</strong><a href="#shop" data-category="Mobiles">Mobiles</a><a href="#shop" data-category="Men">Men</a><a href="#shop" data-category="Women">Women</a></div>
+    <div><strong>Help</strong><a href="#orders">Your orders</a><a href="#cart">Cart and checkout</a><a href="#sell">Sell with us</a></div>
+    <p>Made for everyday India. Prices and offers are illustrative.</p>
+  </div>
+</footer>
+
+<nav class="bottom-nav" aria-label="Mobile navigation">
+  <a href="#home" data-bottom="home"><span>⌂</span>Home</a>
+  <button type="button" data-bottom-categories><span>▦</span>Categories</button>
+  <a id="mobileCartLink" href="#cart" data-bottom="cart"><span>🛒</span>Cart <b id="mobileCartCount">0</b></a>
+  <button type="button" id="mobileAccountBtn"><span>♙</span>Account</button>
+</nav>
+<button id="backToTopFloating" class="back-to-top-floating" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+</button>
+<!-- Quick cart drawer; the full cart page remains available from its action. -->
+<dialog id="cartDrawer" class="cart-drawer" aria-labelledby="cartDrawerTitle">
+  <div class="cart-drawer-panel">
+    <header class="cart-drawer-header">
+      <div><p class="eyebrow">Your picks, together</p><h2 id="cartDrawerTitle">Shopping cart</h2></div>
+      <button class="cart-drawer-close" type="button" data-close-cart-drawer aria-label="Close quick cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+      </button>
+    </header>
+    <div class="cart-drawer-body">
+      <div id="cartDrawerLines"></div>
+      <aside id="cartDrawerSummary" class="summary-card"></aside>
+      <div id="cartDrawerActions" class="cart-drawer-actions"></div>
+    </div>
+  </div>
+</dialog>
+
+<!-- Daily spin reward: eligibility and result are stored locally per signed-in user. -->
+<button id="spinGiftButton" class="spin-gift-button" type="button" aria-label="Spin and win a coupon">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 7v14M12 7H7.5a2.5 2.5 0 1 1 2.5-2.5C10 6 12 7 12 7Zm0 0h4.5A2.5 2.5 0 1 0 14 4.5C14 6 12 7 12 7Z"></path></svg>
+  <span>Spin and win</span>
+</button>
+<dialog id="spinDialog" class="spin-dialog" aria-labelledby="spinDialogTitle">
+  <section class="spin-dialog-content">
+    <header class="feature-dialog-header">
+      <div><p class="eyebrow">A little surprise, every day</p><h2 id="spinDialogTitle">Spin and win</h2></div>
+      <button class="feature-dialog-close" type="button" data-close aria-label="Close spin and win">×</button>
+    </header>
+    <p id="spinMessage" class="spin-message" aria-live="polite"></p>
+    <div class="spin-wheel-wrap">
+      <span class="spin-pointer" aria-hidden="true">▼</span>
+      <svg id="spinWheel" class="spin-wheel" viewBox="0 0 360 360" role="img" aria-labelledby="spinWheelTitle spinWheelDescription">
+        <title id="spinWheelTitle">Six-segment prize wheel</title>
+        <desc id="spinWheelDescription">Prizes include 5 percent off, 10 percent off, free delivery, 50 rupees off, try again, and 15 percent off.</desc>
+        <path d="M180 180 180 20A160 160 0 0 1 318.56 100Z" fill="#2879bd"></path>
+        <path d="M180 180 318.56 100A160 160 0 0 1 318.56 260Z" fill="#188c70"></path>
+        <path d="M180 180 318.56 260A160 160 0 0 1 180 340Z" fill="#7455b8"></path>
+        <path d="M180 180 180 340A160 160 0 0 1 41.44 260Z" fill="#d87919"></path>
+        <path d="M180 180 41.44 260A160 160 0 0 1 41.44 100Z" fill="#c94c58"></path>
+        <path d="M180 180 41.44 100A160 160 0 0 1 180 20Z" fill="#277c9b"></path>
+        <g class="spin-wheel-labels">
+          <g transform="rotate(30 180 180)"><text x="180" y="72">5% off</text></g>
+          <g transform="rotate(90 180 180)"><text x="180" y="72">10% off</text></g>
+          <g transform="rotate(150 180 180)"><text x="180" y="72">Free delivery</text></g>
+          <g transform="rotate(210 180 180)"><text x="180" y="72">₹50 off</text></g>
+          <g transform="rotate(270 180 180)"><text x="180" y="72">Try again</text></g>
+          <g transform="rotate(330 180 180)"><text x="180" y="72">15% off</text></g>
+        </g>
+        <circle cx="180" cy="180" r="39" fill="#fff" stroke="#fff" stroke-width="4"></circle>
+        <text class="spin-wheel-center" x="180" y="186">SPIN</text>
+      </svg>
+    </div>
+    <button id="spinLoginButton" class="button button-outline full" type="button" data-spin-login hidden>Log in to spin</button>
+    <button id="spinButton" class="button button-primary full" type="button">Spin now</button>
+    <div id="spinResult" class="spin-result" aria-live="polite" hidden></div>
+  </section>
+</dialog>
+
+<!-- Comparison selection stays in memory and is limited to three products. -->
+<section id="compareBar" class="compare-bar" aria-label="Selected products to compare" hidden>
+  <div class="compare-bar-content">
+    <div><strong>Compare products</strong><div id="compareSelection" class="compare-selection"></div></div>
+    <div class="compare-bar-actions">
+      <button id="compareClearButton" class="button button-outline" type="button">Clear</button>
+      <button id="compareOpenButton" class="button button-primary" type="button" disabled>Compare now</button>
+    </div>
+  </div>
+</section>
+<dialog id="compareDialog" class="compare-dialog" aria-labelledby="compareDialogTitle">
+  <section class="compare-dialog-content">
+    <header class="feature-dialog-header">
+      <div><p class="eyebrow">Side by side</p><h2 id="compareDialogTitle">Compare products</h2></div>
+      <button class="feature-dialog-close" type="button" data-close aria-label="Close product comparison">×</button>
+    </header>
+    <div id="compareTable" class="compare-table-wrap"></div>
+  </section>
+</dialog>
+
+<!-- This social-proof notice is intentionally demo data, not a real purchase feed. -->
+<aside id="purchaseToast" class="purchase-toast" role="status" aria-live="polite" hidden></aside>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- Login and registration remain localStorage-backed. -->
+<dialog id="authDlg">
+  <form id="authForm" method="dialog" class="dlg-form">
+    <button type="button" class="dialog-close" data-close aria-label="Close">×</button>
+    <p class="eyebrow">Welcome to shopping</p><h2 id="authTitle">Log in</h2>
+    <label id="nameRow" hidden>Name<input name="name" autocomplete="name"></label>
+    <label>Email<input name="email" type="email" maxlength="100" autocomplete="email" required></label>
+    <label>Password<input name="pass" type="password" minlength="4" autocomplete="current-password" required></label>
+    <p id="authErr" class="err" role="alert"></p>
+    <button class="button button-primary full" type="submit">Continue</button>
+    <p class="muted"><a href="#" id="authSwitch">New here? Create an account</a></p>
+    <div class="google-divider" aria-hidden="true"><span></span><span>or</span><span></span></div>
+    <div id="googleSignInButton" class="google-signin-button" hidden></div>
+    <p id="googleSignInNote" class="google-signin-note" role="note" hidden></p>
+  </form>
+</dialog>
+
+<script src="js/products.js"></script>
+<script src="js/product_image_overrides.js"></script>
+<script src="js/illustrations.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

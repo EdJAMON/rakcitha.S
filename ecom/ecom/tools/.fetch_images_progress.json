@@ -1,0 +1,1983 @@
+{
+  "initial_missing": [
+    {
+      "id": "m-redmi-a4-5g",
+      "title": "Redmi A4 5G 4GB/64GB",
+      "category": "Mobiles",
+      "brand": "Redmi",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-realme-narzo-n61",
+      "title": "realme Narzo N61 4GB/64GB",
+      "category": "Mobiles",
+      "brand": "realme",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-poco-c75",
+      "title": "POCO C75 5G 4GB/64GB",
+      "category": "Mobiles",
+      "brand": "POCO",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-motorola-g35",
+      "title": "Motorola G35 5G 4GB/128GB",
+      "category": "Mobiles",
+      "brand": "Motorola",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-samsung-m15",
+      "title": "Samsung Galaxy M15 5G 4GB/128GB",
+      "category": "Mobiles",
+      "brand": "Samsung",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-iqoo-z9-lite",
+      "title": "iQOO Z9 Lite 5G 4GB/128GB",
+      "category": "Mobiles",
+      "brand": "iQOO",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-lava-blaze-3",
+      "title": "Lava Blaze 3 5G 6GB/128GB",
+      "category": "Mobiles",
+      "brand": "Lava",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-redmi-13c",
+      "title": "Redmi 13C 5G 4GB/128GB",
+      "category": "Mobiles",
+      "brand": "Redmi",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "l-lenovo-ideapad-slim-3",
+      "title": "Lenovo IdeaPad Slim 3 8GB/512GB",
+      "category": "Laptops",
+      "brand": "Lenovo",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-acer-aspire-lite",
+      "title": "Acer Aspire Lite 8GB/512GB",
+      "category": "Laptops",
+      "brand": "Acer",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-asus-vivobook-go-15",
+      "title": "ASUS Vivobook Go 15 8GB/512GB",
+      "category": "Laptops",
+      "brand": "ASUS",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-hp-15s",
+      "title": "HP 15s Laptop Core i3 8GB/512GB",
+      "category": "Laptops",
+      "brand": "HP",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-dell-inspiron-15",
+      "title": "Dell Inspiron 15 8GB/512GB",
+      "category": "Laptops",
+      "brand": "Dell",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-lenovo-v15",
+      "title": "Lenovo V15 8GB/512GB",
+      "category": "Laptops",
+      "brand": "Lenovo",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "men-roadster-graphic-tee",
+      "title": "Roadster Oversized Graphic Cotton T-shirt",
+      "category": "Men",
+      "brand": "Roadster",
+      "gender": "Men",
+      "subcategory": "T-shirts"
+    },
+    {
+      "id": "men-hrx-dryfit-tee",
+      "title": "HRX Rapid-Dry Training T-shirt",
+      "category": "Men",
+      "brand": "HRX",
+      "gender": "Men",
+      "subcategory": "T-shirts"
+    },
+    {
+      "id": "men-allen-solly-polo",
+      "title": "Allen Solly Cotton Polo T-shirt",
+      "category": "Men",
+      "brand": "Allen Solly",
+      "gender": "Men",
+      "subcategory": "T-shirts"
+    },
+    {
+      "id": "men-peter-england-shirt",
+      "title": "Peter England Checked Casual Shirt",
+      "category": "Men",
+      "brand": "Peter England",
+      "gender": "Men",
+      "subcategory": "Shirts"
+    },
+    {
+      "id": "men-roadster-shirt",
+      "title": "Roadster Slim Fit Casual Shirt",
+      "category": "Men",
+      "brand": "Roadster",
+      "gender": "Men",
+      "subcategory": "Shirts"
+    },
+    {
+      "id": "men-allen-solly-shirt",
+      "title": "Allen Solly Solid Cotton Shirt",
+      "category": "Men",
+      "brand": "Allen Solly",
+      "gender": "Men",
+      "subcategory": "Shirts"
+    },
+    {
+      "id": "men-roadster-baggy-jeans",
+      "title": "Roadster Relaxed Fit Baggy Jeans",
+      "category": "Men",
+      "brand": "Roadster",
+      "gender": "Men",
+      "subcategory": "Jeans"
+    },
+    {
+      "id": "men-wrangler-straight-jeans",
+      "title": "Wrangler Regular Fit Straight Jeans",
+      "category": "Men",
+      "brand": "Wrangler",
+      "gender": "Men",
+      "subcategory": "Jeans"
+    },
+    {
+      "id": "men-lee-tapered-jeans",
+      "title": "Lee Tapered Fit Denim Jeans",
+      "category": "Men",
+      "brand": "Lee",
+      "gender": "Men",
+      "subcategory": "Jeans"
+    },
+    {
+      "id": "men-roadster-cargo-pants",
+      "title": "Roadster Cotton Cargo Trousers",
+      "category": "Men",
+      "brand": "Roadster",
+      "gender": "Men",
+      "subcategory": "Trousers and Cargos"
+    },
+    {
+      "id": "men-hrx-cargo-joggers",
+      "title": "HRX Cotton Cargo Joggers",
+      "category": "Men",
+      "brand": "HRX",
+      "gender": "Men",
+      "subcategory": "Trousers and Cargos"
+    },
+    {
+      "id": "men-allen-solly-chinos",
+      "title": "Allen Solly Slim Fit Chinos",
+      "category": "Men",
+      "brand": "Allen Solly",
+      "gender": "Men",
+      "subcategory": "Trousers and Cargos"
+    },
+    {
+      "id": "men-manyavar-kurta",
+      "title": "Manyavar Cotton Blend Straight Kurta",
+      "category": "Men",
+      "brand": "Manyavar",
+      "gender": "Men",
+      "subcategory": "Ethnic Wear"
+    },
+    {
+      "id": "men-fabindia-kurta",
+      "title": "Fabindia Printed Cotton Kurta",
+      "category": "Men",
+      "brand": "Fabindia",
+      "gender": "Men",
+      "subcategory": "Ethnic Wear"
+    },
+    {
+      "id": "men-bata-formal-shoes",
+      "title": "Bata Men Formal Lace-up Shoes",
+      "category": "Men",
+      "brand": "Bata",
+      "gender": "Men",
+      "subcategory": "Footwear"
+    },
+    {
+      "id": "men-puma-smashic-sneakers",
+      "title": "Puma Smashic Casual Sneakers",
+      "category": "Men",
+      "brand": "Puma",
+      "gender": "Men",
+      "subcategory": "Footwear"
+    },
+    {
+      "id": "men-noise-colorfit-pulse-4",
+      "title": "Noise ColorFit Pulse 4 Smartwatch",
+      "category": "Men",
+      "brand": "Noise",
+      "gender": "Men",
+      "subcategory": "Watches"
+    },
+    {
+      "id": "men-wildcraft-backpack",
+      "title": "Wildcraft Everyday Backpack",
+      "category": "Men",
+      "brand": "Wildcraft",
+      "gender": "Men",
+      "subcategory": "Bags"
+    },
+    {
+      "id": "men-skybags-backpack",
+      "title": "Skybags Urban Backpack",
+      "category": "Men",
+      "brand": "Skybags",
+      "gender": "Men",
+      "subcategory": "Bags"
+    },
+    {
+      "id": "women-w-cotton-kurta",
+      "title": "W Women Straight Cotton Kurta",
+      "category": "Women",
+      "brand": "W",
+      "gender": "Women",
+      "subcategory": "Kurtas and Kurta Sets"
+    },
+    {
+      "id": "women-biba-printed-kurta",
+      "title": "Biba Printed Straight Kurta",
+      "category": "Women",
+      "brand": "Biba",
+      "gender": "Women",
+      "subcategory": "Kurtas and Kurta Sets"
+    },
+    {
+      "id": "women-biba-printed-saree",
+      "title": "Biba Printed Art Silk Saree",
+      "category": "Women",
+      "brand": "Biba",
+      "gender": "Women",
+      "subcategory": "Sarees"
+    },
+    {
+      "id": "women-libas-chiffon-saree",
+      "title": "Libas Floral Chiffon Saree",
+      "category": "Women",
+      "brand": "Libas",
+      "gender": "Women",
+      "subcategory": "Sarees"
+    },
+    {
+      "id": "women-max-cotton-tee",
+      "title": "Max Women Cotton Crew-neck T-shirt",
+      "category": "Women",
+      "brand": "Max",
+      "gender": "Women",
+      "subcategory": "Tops and Tees"
+    },
+    {
+      "id": "women-roadster-oversized-tee",
+      "title": "Roadster Oversized Graphic T-shirt",
+      "category": "Women",
+      "brand": "Roadster",
+      "gender": "Women",
+      "subcategory": "Tops and Tees"
+    },
+    {
+      "id": "women-allen-solly-polo",
+      "title": "Allen Solly Women Cotton Polo T-shirt",
+      "category": "Women",
+      "brand": "Allen Solly",
+      "gender": "Women",
+      "subcategory": "Tops and Tees"
+    },
+    {
+      "id": "women-roadster-wide-jeans",
+      "title": "Roadster Wide-leg High-rise Jeans",
+      "category": "Women",
+      "brand": "Roadster",
+      "gender": "Women",
+      "subcategory": "Jeans and Palazzos"
+    },
+    {
+      "id": "women-biba-palazzo",
+      "title": "Biba Printed Rayon Palazzo Pants",
+      "category": "Women",
+      "brand": "Biba",
+      "gender": "Women",
+      "subcategory": "Jeans and Palazzos"
+    },
+    {
+      "id": "women-w-palazzo",
+      "title": "W Women Cotton Wide-leg Palazzos",
+      "category": "Women",
+      "brand": "W",
+      "gender": "Women",
+      "subcategory": "Jeans and Palazzos"
+    },
+    {
+      "id": "women-libas-coord",
+      "title": "Libas Printed Cotton Co-ord Set",
+      "category": "Women",
+      "brand": "Libas",
+      "gender": "Women",
+      "subcategory": "Co-ord Sets"
+    },
+    {
+      "id": "women-biba-coord",
+      "title": "Biba Cotton Kurta Co-ord Set",
+      "category": "Women",
+      "brand": "Biba",
+      "gender": "Women",
+      "subcategory": "Co-ord Sets"
+    },
+    {
+      "id": "women-max-coord",
+      "title": "Max Women Textured Co-ord Set",
+      "category": "Women",
+      "brand": "Max",
+      "gender": "Women",
+      "subcategory": "Co-ord Sets"
+    },
+    {
+      "id": "women-bata-sandals",
+      "title": "Bata Comfit Women Casual Sandals",
+      "category": "Women",
+      "brand": "Bata",
+      "gender": "Women",
+      "subcategory": "Footwear"
+    },
+    {
+      "id": "women-campus-chunky-sneakers",
+      "title": "Campus Women Chunky Casual Sneakers",
+      "category": "Women",
+      "brand": "Campus",
+      "gender": "Women",
+      "subcategory": "Footwear"
+    },
+    {
+      "id": "women-baggit-handbag",
+      "title": "Baggit Faux Leather Shoulder Bag",
+      "category": "Women",
+      "brand": "Baggit",
+      "gender": "Women",
+      "subcategory": "Handbags"
+    },
+    {
+      "id": "women-giva-stud-earrings",
+      "title": "Giva Silver-plated Stud Earrings",
+      "category": "Women",
+      "brand": "Giva",
+      "gender": "Women",
+      "subcategory": "Jewellery"
+    },
+    {
+      "id": "women-voylla-jewellery-set",
+      "title": "Voylla Gold-tone Jewellery Set",
+      "category": "Women",
+      "brand": "Voylla",
+      "gender": "Women",
+      "subcategory": "Jewellery"
+    },
+    {
+      "id": "kids-max-boys-tee",
+      "title": "Max Kids Boys Cotton Graphic T-shirt",
+      "category": "Kids",
+      "brand": "Max",
+      "gender": "Kids",
+      "subcategory": "Boys Wear"
+    },
+    {
+      "id": "kids-allen-solly-junior-shirt",
+      "title": "Allen Solly Junior Boys Checked Shirt",
+      "category": "Kids",
+      "brand": "Allen Solly",
+      "gender": "Kids",
+      "subcategory": "Boys Wear"
+    },
+    {
+      "id": "kids-hopscotch-boys-kurta",
+      "title": "Hopscotch Boys Printed Cotton Kurta",
+      "category": "Kids",
+      "brand": "Hopscotch",
+      "gender": "Kids",
+      "subcategory": "Boys Wear"
+    },
+    {
+      "id": "kids-mothercare-joggers",
+      "title": "Mothercare Boys Cotton Joggers",
+      "category": "Kids",
+      "brand": "Mothercare",
+      "gender": "Kids",
+      "subcategory": "Boys Wear"
+    },
+    {
+      "id": "kids-max-girls-dress",
+      "title": "Max Girls Floral Cotton Dress",
+      "category": "Kids",
+      "brand": "Max",
+      "gender": "Kids",
+      "subcategory": "Girls Wear"
+    },
+    {
+      "id": "kids-hopscotch-girls-frock",
+      "title": "Hopscotch Girls Party Frock",
+      "category": "Kids",
+      "brand": "Hopscotch",
+      "gender": "Kids",
+      "subcategory": "Girls Wear"
+    },
+    {
+      "id": "kids-biba-girls-kurta",
+      "title": "Biba Girls Printed Kurta Set",
+      "category": "Kids",
+      "brand": "Biba",
+      "gender": "Kids",
+      "subcategory": "Girls Wear"
+    },
+    {
+      "id": "kids-babyhug-leggings",
+      "title": "Babyhug Girls Cotton Leggings Pack of 2",
+      "category": "Kids",
+      "brand": "Babyhug",
+      "gender": "Kids",
+      "subcategory": "Girls Wear"
+    },
+    {
+      "id": "kids-skybags-school-backpack",
+      "title": "Skybags Kids School Backpack",
+      "category": "Kids",
+      "brand": "Skybags",
+      "gender": "Kids",
+      "subcategory": "School Bags"
+    },
+    {
+      "id": "kids-safari-school-bag",
+      "title": "Safari Small School Backpack",
+      "category": "Kids",
+      "brand": "Safari",
+      "gender": "Kids",
+      "subcategory": "School Bags"
+    },
+    {
+      "id": "kids-wildcraft-backpack",
+      "title": "Wildcraft Kids Daypack",
+      "category": "Kids",
+      "brand": "Wildcraft",
+      "gender": "Kids",
+      "subcategory": "School Bags"
+    },
+    {
+      "id": "kids-american-tourister-bag",
+      "title": "American Tourister Kids School Bag",
+      "category": "Kids",
+      "brand": "American Tourister",
+      "gender": "Kids",
+      "subcategory": "School Bags"
+    },
+    {
+      "id": "kids-bata-school-shoes",
+      "title": "Bata Kids School Shoes",
+      "category": "Kids",
+      "brand": "Bata",
+      "gender": "Kids",
+      "subcategory": "Footwear"
+    },
+    {
+      "id": "kids-campus-running-shoes",
+      "title": "Campus Kids Running Shoes",
+      "category": "Kids",
+      "brand": "Campus",
+      "gender": "Kids",
+      "subcategory": "Footwear"
+    },
+    {
+      "id": "kids-puma-smash-sneakers",
+      "title": "Puma Kids Smash Sneakers",
+      "category": "Kids",
+      "brand": "Puma",
+      "gender": "Kids",
+      "subcategory": "Footwear"
+    },
+    {
+      "id": "kids-liberty-school-shoes",
+      "title": "Liberty Kids School Shoes",
+      "category": "Kids",
+      "brand": "Liberty",
+      "gender": "Kids",
+      "subcategory": "Footwear"
+    },
+    {
+      "id": "kids-funskool-building-blocks",
+      "title": "Funskool Building Blocks Set",
+      "category": "Kids",
+      "brand": "Funskool",
+      "gender": "Kids",
+      "subcategory": "Toys"
+    },
+    {
+      "id": "kids-funskool-ring-toss",
+      "title": "Funskool Ring Toss Game",
+      "category": "Kids",
+      "brand": "Funskool",
+      "gender": "Kids",
+      "subcategory": "Toys"
+    },
+    {
+      "id": "kids-hot-wheels-five-pack",
+      "title": "Hot Wheels Basic Cars 5-Pack",
+      "category": "Kids",
+      "brand": "Hot Wheels",
+      "gender": "Kids",
+      "subcategory": "Toys"
+    },
+    {
+      "id": "kids-lego-classic-bricks",
+      "title": "LEGO Classic Bricks and Animals Set",
+      "category": "Kids",
+      "brand": "LEGO",
+      "gender": "Kids",
+      "subcategory": "Toys"
+    },
+    {
+      "id": "el-boat-airdopes-141",
+      "title": "boAt Airdopes 141 Bluetooth Earbuds",
+      "category": "Electronics",
+      "brand": "boAt",
+      "gender": "",
+      "subcategory": "Wireless earbuds"
+    },
+    {
+      "id": "el-boat-bassheads-100",
+      "title": "boAt BassHeads 100 Wired Earphones",
+      "category": "Electronics",
+      "brand": "boAt",
+      "gender": "",
+      "subcategory": "Audio"
+    },
+    {
+      "id": "el-noise-buds-vs102",
+      "title": "Noise Buds VS102 Earbuds",
+      "category": "Electronics",
+      "brand": "Noise",
+      "gender": "",
+      "subcategory": "Wireless earbuds"
+    },
+    {
+      "id": "el-boat-stone-352",
+      "title": "boAt Stone 352 Bluetooth Speaker",
+      "category": "Electronics",
+      "brand": "boAt",
+      "gender": "",
+      "subcategory": "Speakers"
+    },
+    {
+      "id": "el-ambrane-power-bank",
+      "title": "Ambrane 10000mAh Power Bank",
+      "category": "Electronics",
+      "brand": "Ambrane",
+      "gender": "",
+      "subcategory": "Power banks"
+    },
+    {
+      "id": "el-portronics-mobile-stand",
+      "title": "Portronics Adjustable Mobile Stand",
+      "category": "Electronics",
+      "brand": "Portronics",
+      "gender": "",
+      "subcategory": "Mobile accessories"
+    },
+    {
+      "id": "el-sandisk-microsd-128",
+      "title": "SanDisk Ultra microSDXC 128GB",
+      "category": "Electronics",
+      "brand": "SanDisk",
+      "gender": "",
+      "subcategory": "Storage"
+    },
+    {
+      "id": "el-tp-link-tapo-c100",
+      "title": "TP-Link Tapo C100 Wi-Fi Camera",
+      "category": "Electronics",
+      "brand": "TP-Link",
+      "gender": "",
+      "subcategory": "Smart home"
+    },
+    {
+      "id": "el-logitech-m171",
+      "title": "Logitech M171 Wireless Mouse",
+      "category": "Electronics",
+      "brand": "Logitech",
+      "gender": "",
+      "subcategory": "Computer accessories"
+    },
+    {
+      "id": "el-jbl-c100si",
+      "title": "JBL C100SI Wired Earphones",
+      "category": "Electronics",
+      "brand": "JBL",
+      "gender": "",
+      "subcategory": "Audio"
+    },
+    {
+      "id": "home-nilkamal-chair",
+      "title": "Nilkamal High-back Plastic Chair",
+      "category": "Home",
+      "brand": "Nilkamal",
+      "gender": "",
+      "subcategory": "Furniture"
+    },
+    {
+      "id": "home-ikea-marius-stool",
+      "title": "IKEA MARIUS Stool",
+      "category": "Home",
+      "brand": "IKEA",
+      "gender": "",
+      "subcategory": "Furniture"
+    },
+    {
+      "id": "home-ikea-lack-table",
+      "title": "IKEA LACK Side Table",
+      "category": "Home",
+      "brand": "IKEA",
+      "gender": "",
+      "subcategory": "Furniture"
+    },
+    {
+      "id": "home-godrej-shoe-rack",
+      "title": "Godrej Interio 3-tier Shoe Rack",
+      "category": "Home",
+      "brand": "Godrej Interio",
+      "gender": "",
+      "subcategory": "Storage"
+    },
+    {
+      "id": "home-wakefit-pillow",
+      "title": "Wakefit Memory Foam Pillow",
+      "category": "Home",
+      "brand": "Wakefit",
+      "gender": "",
+      "subcategory": "Bedding"
+    },
+    {
+      "id": "home-cello-storage-basket",
+      "title": "Cello Multipurpose Storage Basket",
+      "category": "Home",
+      "brand": "Cello",
+      "gender": "",
+      "subcategory": "Storage"
+    },
+    {
+      "id": "home-milton-water-jug",
+      "title": "Milton Plastic Water Jug 2L",
+      "category": "Home",
+      "brand": "Milton",
+      "gender": "",
+      "subcategory": "Home essentials"
+    },
+    {
+      "id": "home-ikea-kuggis-box",
+      "title": "IKEA KUGGIS Storage Box",
+      "category": "Home",
+      "brand": "IKEA",
+      "gender": "",
+      "subcategory": "Storage"
+    },
+    {
+      "id": "home-cello-folding-stool",
+      "title": "Cello Folding Step Stool",
+      "category": "Home",
+      "brand": "Cello",
+      "gender": "",
+      "subcategory": "Furniture"
+    },
+    {
+      "id": "kitchen-prestige-induction",
+      "title": "Prestige PIC 3.0 V3 Induction Cooktop",
+      "category": "Home & Kitchen",
+      "brand": "Prestige",
+      "gender": "",
+      "subcategory": "Appliances"
+    },
+    {
+      "id": "kitchen-milton-flask",
+      "title": "Milton Thermosteel Flask 500ml",
+      "category": "Home & Kitchen",
+      "brand": "Milton",
+      "gender": "",
+      "subcategory": "Drinkware"
+    },
+    {
+      "id": "kitchen-cello-lunchbox",
+      "title": "Cello Insulated Lunch Box",
+      "category": "Home & Kitchen",
+      "brand": "Cello",
+      "gender": "",
+      "subcategory": "Lunch boxes"
+    },
+    {
+      "id": "kitchen-prestige-pressure-cooker",
+      "title": "Prestige Popular Aluminium Pressure Cooker 3L",
+      "category": "Home & Kitchen",
+      "brand": "Prestige",
+      "gender": "",
+      "subcategory": "Cookware"
+    },
+    {
+      "id": "kitchen-hawkins-futura-pan",
+      "title": "Hawkins Futura Nonstick Frying Pan",
+      "category": "Home & Kitchen",
+      "brand": "Hawkins",
+      "gender": "",
+      "subcategory": "Cookware"
+    },
+    {
+      "id": "kitchen-borosil-bowl-set",
+      "title": "Borosil Glass Bowl Set",
+      "category": "Home & Kitchen",
+      "brand": "Borosil",
+      "gender": "",
+      "subcategory": "Tableware"
+    },
+    {
+      "id": "kitchen-butterfly-gas-stove",
+      "title": "Butterfly Smart Glass 3-burner Gas Stove",
+      "category": "Home & Kitchen",
+      "brand": "Butterfly",
+      "gender": "",
+      "subcategory": "Appliances"
+    },
+    {
+      "id": "kitchen-pigeon-kettle",
+      "title": "Pigeon Electric Kettle 1.5L",
+      "category": "Home & Kitchen",
+      "brand": "Pigeon",
+      "gender": "",
+      "subcategory": "Appliances"
+    },
+    {
+      "id": "kitchen-wonderchef-nutriblend",
+      "title": "Wonderchef Nutri-blend Mixer Blender",
+      "category": "Home & Kitchen",
+      "brand": "Wonderchef",
+      "gender": "",
+      "subcategory": "Appliances"
+    },
+    {
+      "id": "book-ncert-maths-10",
+      "title": "Mathematics Textbook Class 10",
+      "category": "Books",
+      "brand": "NCERT",
+      "gender": "",
+      "subcategory": "School textbooks"
+    },
+    {
+      "id": "book-ncert-science-10",
+      "title": "Science Textbook Class 10",
+      "category": "Books",
+      "brand": "NCERT",
+      "gender": "",
+      "subcategory": "School textbooks"
+    },
+    {
+      "id": "book-ncert-physics-11",
+      "title": "Physics Textbook Class 11 Part I",
+      "category": "Books",
+      "brand": "NCERT",
+      "gender": "",
+      "subcategory": "School textbooks"
+    },
+    {
+      "id": "book-oxford-student-dictionary",
+      "title": "Oxford Student Dictionary",
+      "category": "Books",
+      "brand": "Oxford University Press",
+      "gender": "",
+      "subcategory": "Reference books"
+    },
+    {
+      "id": "book-atomic-habits",
+      "title": "Atomic Habits by James Clear",
+      "category": "Books",
+      "brand": "Penguin Random House",
+      "gender": "",
+      "subcategory": "Self-help"
+    },
+    {
+      "id": "book-psychology-money",
+      "title": "The Psychology of Money by Morgan Housel",
+      "category": "Books",
+      "brand": "Jaico Publishing House",
+      "gender": "",
+      "subcategory": "Finance"
+    },
+    {
+      "id": "book-ikigai",
+      "title": "Ikigai by Hector Garcia and Francesc Miralles",
+      "category": "Books",
+      "brand": "Penguin Random House",
+      "gender": "",
+      "subcategory": "Self-help"
+    },
+    {
+      "id": "book-alchemist",
+      "title": "The Alchemist by Paulo Coelho",
+      "category": "Books",
+      "brand": "HarperCollins India",
+      "gender": "",
+      "subcategory": "Fiction"
+    },
+    {
+      "id": "book-objective-english",
+      "title": "Objective General English by S. P. Bakshi",
+      "category": "Books",
+      "brand": "Arihant",
+      "gender": "",
+      "subcategory": "Exam preparation"
+    },
+    {
+      "id": "book-quantitative-aptitude",
+      "title": "Quantitative Aptitude by R. S. Aggarwal",
+      "category": "Books",
+      "brand": "S. Chand",
+      "gender": "",
+      "subcategory": "Exam preparation"
+    },
+    {
+      "id": "sport-nivia-football",
+      "title": "Nivia Storm Football",
+      "category": "Sports",
+      "brand": "Nivia",
+      "gender": "",
+      "subcategory": "Football"
+    },
+    {
+      "id": "sport-cosco-basketball",
+      "title": "Cosco Basketball",
+      "category": "Sports",
+      "brand": "Cosco",
+      "gender": "",
+      "subcategory": "Basketball"
+    },
+    {
+      "id": "sport-domyos-yoga-mat",
+      "title": "Decathlon Domyos Yoga Mat",
+      "category": "Sports",
+      "brand": "Decathlon",
+      "gender": "",
+      "subcategory": "Fitness"
+    },
+    {
+      "id": "sport-boldfit-resistance-bands",
+      "title": "Boldfit Resistance Bands Set",
+      "category": "Sports",
+      "brand": "Boldfit",
+      "gender": "",
+      "subcategory": "Fitness"
+    },
+    {
+      "id": "sport-kipsta-training-football",
+      "title": "Decathlon Kipsta Training Football",
+      "category": "Sports",
+      "brand": "Decathlon",
+      "gender": "",
+      "subcategory": "Football"
+    },
+    {
+      "id": "sport-domyos-skipping-rope",
+      "title": "Decathlon Domyos Skipping Rope",
+      "category": "Sports",
+      "brand": "Decathlon",
+      "gender": "",
+      "subcategory": "Fitness"
+    },
+    {
+      "id": "sport-nivia-volleyball",
+      "title": "Nivia Volleyball",
+      "category": "Sports",
+      "brand": "Nivia",
+      "gender": "",
+      "subcategory": "Volleyball"
+    },
+    {
+      "id": "sport-sg-cricket-gloves",
+      "title": "SG Cricket Batting Gloves",
+      "category": "Sports",
+      "brand": "SG",
+      "gender": "",
+      "subcategory": "Cricket"
+    },
+    {
+      "id": "beauty-himalaya-neem-facewash",
+      "title": "Himalaya Purifying Neem Face Wash 150ml",
+      "category": "Beauty & Personal Care",
+      "brand": "Himalaya",
+      "gender": "",
+      "subcategory": "Face care"
+    },
+    {
+      "id": "beauty-nivea-soft-cream",
+      "title": "Nivea Soft Moisturizer 100ml",
+      "category": "Beauty & Personal Care",
+      "brand": "Nivea",
+      "gender": "",
+      "subcategory": "Skin care"
+    },
+    {
+      "id": "beauty-lakme-9to5-lipcolor",
+      "title": "Lakme 9 to 5 Primer + Matte Lip Color",
+      "category": "Beauty & Personal Care",
+      "brand": "Lakme",
+      "gender": "",
+      "subcategory": "Makeup"
+    },
+    {
+      "id": "beauty-maybelline-colossal-kajal",
+      "title": "Maybelline Colossal Kajal",
+      "category": "Beauty & Personal Care",
+      "brand": "Maybelline",
+      "gender": "",
+      "subcategory": "Makeup"
+    },
+    {
+      "id": "beauty-mamaearth-onion-hair-oil",
+      "title": "Mamaearth Onion Hair Oil 150ml",
+      "category": "Beauty & Personal Care",
+      "brand": "Mamaearth",
+      "gender": "",
+      "subcategory": "Hair care"
+    },
+    {
+      "id": "beauty-minimalist-salicylic-serum",
+      "title": "Minimalist 2% Salicylic Acid Face Serum",
+      "category": "Beauty & Personal Care",
+      "brand": "Minimalist",
+      "gender": "",
+      "subcategory": "Face care"
+    },
+    {
+      "id": "beauty-plum-green-tea-toner",
+      "title": "Plum Green Tea Alcohol-free Toner",
+      "category": "Beauty & Personal Care",
+      "brand": "Plum",
+      "gender": "",
+      "subcategory": "Skin care"
+    },
+    {
+      "id": "beauty-dove-daily-shine-shampoo",
+      "title": "Dove Daily Shine Shampoo 340ml",
+      "category": "Beauty & Personal Care",
+      "brand": "Dove",
+      "gender": "",
+      "subcategory": "Hair care"
+    },
+    {
+      "id": "beauty-philips-bikini-trimmer",
+      "title": "Philips Essential Bikini Trimmer HP6306/00",
+      "category": "Beauty & Personal Care",
+      "brand": "Philips",
+      "gender": "",
+      "subcategory": "Personal care appliances"
+    },
+    {
+      "id": "beauty-beardo-charcoal-facewash",
+      "title": "Beardo Activated Charcoal Face Wash",
+      "category": "Beauty & Personal Care",
+      "brand": "Beardo",
+      "gender": "",
+      "subcategory": "Face care"
+    },
+    {
+      "id": "grocery-tata-sampann-toor-dal",
+      "title": "Tata Sampann Toor Dal 1kg",
+      "category": "Grocery",
+      "brand": "Tata Sampann",
+      "gender": "",
+      "subcategory": "Pulses"
+    },
+    {
+      "id": "grocery-aashirvaad-atta",
+      "title": "Aashirvaad Whole Wheat Atta 5kg",
+      "category": "Grocery",
+      "brand": "Aashirvaad",
+      "gender": "",
+      "subcategory": "Staples"
+    },
+    {
+      "id": "grocery-fortune-sunlite-oil",
+      "title": "Fortune Sunlite Sunflower Oil 1L",
+      "category": "Grocery",
+      "brand": "Fortune",
+      "gender": "",
+      "subcategory": "Cooking oil"
+    },
+    {
+      "id": "grocery-tata-tea-premium",
+      "title": "Tata Tea Premium 500g",
+      "category": "Grocery",
+      "brand": "Tata Tea",
+      "gender": "",
+      "subcategory": "Tea and coffee"
+    },
+    {
+      "id": "grocery-amul-taaza-milk",
+      "title": "Amul Taaza Toned Milk 1L",
+      "category": "Grocery",
+      "brand": "Amul",
+      "gender": "",
+      "subcategory": "Dairy"
+    },
+    {
+      "id": "grocery-parle-g-gold",
+      "title": "Parle-G Gold Biscuits 1kg",
+      "category": "Grocery",
+      "brand": "Parle",
+      "gender": "",
+      "subcategory": "Snacks"
+    },
+    {
+      "id": "grocery-britannia-good-day",
+      "title": "Britannia Good Day Cashew 600g",
+      "category": "Grocery",
+      "brand": "Britannia",
+      "gender": "",
+      "subcategory": "Snacks"
+    },
+    {
+      "id": "grocery-maggi-noodles",
+      "title": "Maggi 2-Minute Noodles Pack of 12",
+      "category": "Grocery",
+      "brand": "Maggi",
+      "gender": "",
+      "subcategory": "Instant food"
+    },
+    {
+      "id": "grocery-tata-salt",
+      "title": "Tata Salt 1kg",
+      "category": "Grocery",
+      "brand": "Tata Salt",
+      "gender": "",
+      "subcategory": "Staples"
+    },
+    {
+      "id": "grocery-mtr-paneer-masala",
+      "title": "MTR Paneer Butter Masala 300g",
+      "category": "Grocery",
+      "brand": "MTR",
+      "gender": "",
+      "subcategory": "Ready-to-eat"
+    }
+  ],
+  "processed_ids": [
+    "kids-allen-solly-junior-shirt",
+    "kids-american-tourister-bag",
+    "kids-babyhug-leggings",
+    "kids-bata-school-shoes",
+    "kids-biba-girls-kurta",
+    "kids-campus-running-shoes",
+    "kids-hopscotch-boys-kurta",
+    "kids-hopscotch-girls-frock",
+    "kids-max-boys-tee",
+    "kids-max-girls-dress",
+    "kids-mothercare-joggers",
+    "kids-puma-smash-sneakers",
+    "kids-safari-school-bag",
+    "kids-skybags-school-backpack",
+    "kids-wildcraft-backpack",
+    "l-acer-aspire-lite",
+    "l-asus-vivobook-go-15",
+    "l-dell-inspiron-15",
+    "l-hp-15s",
+    "l-lenovo-ideapad-slim-3",
+    "l-lenovo-v15",
+    "m-iqoo-z9-lite",
+    "m-lava-blaze-3",
+    "m-motorola-g35",
+    "m-poco-c75",
+    "m-realme-narzo-n61",
+    "m-redmi-13c",
+    "m-redmi-a4-5g",
+    "m-samsung-m15",
+    "men-allen-solly-chinos",
+    "men-allen-solly-polo",
+    "men-allen-solly-shirt",
+    "men-bata-formal-shoes",
+    "men-fabindia-kurta",
+    "men-hrx-cargo-joggers",
+    "men-hrx-dryfit-tee",
+    "men-lee-tapered-jeans",
+    "men-manyavar-kurta",
+    "men-noise-colorfit-pulse-4",
+    "men-peter-england-shirt",
+    "men-puma-smashic-sneakers",
+    "men-roadster-baggy-jeans",
+    "men-roadster-cargo-pants",
+    "men-roadster-graphic-tee",
+    "men-roadster-shirt",
+    "men-skybags-backpack",
+    "men-wildcraft-backpack",
+    "men-wrangler-straight-jeans",
+    "women-allen-solly-polo",
+    "women-baggit-handbag",
+    "women-bata-sandals",
+    "women-biba-coord",
+    "women-biba-palazzo",
+    "women-biba-printed-kurta",
+    "women-biba-printed-saree",
+    "women-campus-chunky-sneakers",
+    "women-giva-stud-earrings",
+    "women-libas-chiffon-saree",
+    "women-libas-coord",
+    "women-max-coord",
+    "women-max-cotton-tee",
+    "women-roadster-oversized-tee",
+    "women-roadster-wide-jeans",
+    "women-voylla-jewellery-set",
+    "women-w-cotton-kurta",
+    "women-w-palazzo"
+  ],
+  "exact": [],
+  "generic": [
+    {
+      "product": {
+        "id": "men-roadster-graphic-tee",
+        "title": "Roadster Oversized Graphic Cotton T-shirt",
+        "category": "Men",
+        "brand": "Roadster",
+        "gender": "Men",
+        "subcategory": "T-shirts"
+      },
+      "candidate": {
+        "source": "Openverse (flickr)",
+        "creator": "deb roby",
+        "license": "by",
+        "landing_url": "https://www.flickr.com/photos/45802332@N00/2860455191",
+        "url": "https://live.staticflickr.com/3245/2860455191_ed32490dd1_b.jpg",
+        "title": "V-fold shibori t-shirt, turquoise/emerald"
+      }
+    },
+    {
+      "product": {
+        "id": "men-allen-solly-polo",
+        "title": "Allen Solly Cotton Polo T-shirt",
+        "category": "Men",
+        "brand": "Allen Solly",
+        "gender": "Men",
+        "subcategory": "T-shirts"
+      },
+      "candidate": {
+        "source": "Openverse (flickr)",
+        "creator": "deb roby",
+        "license": "by",
+        "landing_url": "https://www.flickr.com/photos/45802332@N00/2860455191",
+        "url": "https://live.staticflickr.com/3245/2860455191_ed32490dd1_b.jpg",
+        "title": "V-fold shibori t-shirt, turquoise/emerald"
+      }
+    },
+    {
+      "product": {
+        "id": "men-roadster-baggy-jeans",
+        "title": "Roadster Relaxed Fit Baggy Jeans",
+        "category": "Men",
+        "brand": "Roadster",
+        "gender": "Men",
+        "subcategory": "Jeans"
+      },
+      "candidate": {
+        "source": "Openverse (flickr)",
+        "creator": "Tigist Sapphire",
+        "license": "by-sa",
+        "landing_url": "https://www.flickr.com/photos/73159597@N03/13378180513",
+        "url": "https://live.staticflickr.com/3741/13378180513_e4ef6e314f_b.jpg",
+        "title": "Somnia - Bebop Jeans (Denim) & Death Heart (Gray) & an lar Poses - Rainy Day"
+      }
+    },
+    {
+      "product": {
+        "id": "men-wrangler-straight-jeans",
+        "title": "Wrangler Regular Fit Straight Jeans",
+        "category": "Men",
+        "brand": "Wrangler",
+        "gender": "Men",
+        "subcategory": "Jeans"
+      },
+      "candidate": {
+        "title": "Somnia - Bebop Jeans (Denim) & Death Heart (Gray) & an lar Poses - Rainy Day",
+        "description": "\"Somnia - Bebop Jeans (Denim) & Death Heart (Gray) & an lar Poses - Rainy Day\" by Tigist Sapphire is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+        "url": "https://live.staticflickr.com/3741/13378180513_e4ef6e314f_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/73159597@N03/13378180513",
+        "source": "Openverse (flickr)",
+        "creator": "Tigist Sapphire",
+        "license": "by-sa",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 776,
+        "height": 1024,
+        "relevance": 5,
+        "alt": "",
+        "tags": "",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "men-lee-tapered-jeans",
+        "title": "Lee Tapered Fit Denim Jeans",
+        "category": "Men",
+        "brand": "Lee",
+        "gender": "Men",
+        "subcategory": "Jeans"
+      },
+      "candidate": {
+        "title": "Somnia - Bebop Jeans (Denim) & Death Heart (Gray) & an lar Poses - Rainy Day",
+        "description": "\"Somnia - Bebop Jeans (Denim) & Death Heart (Gray) & an lar Poses - Rainy Day\" by Tigist Sapphire is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+        "url": "https://live.staticflickr.com/3741/13378180513_e4ef6e314f_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/73159597@N03/13378180513",
+        "source": "Openverse (flickr)",
+        "creator": "Tigist Sapphire",
+        "license": "by-sa",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 776,
+        "height": 1024,
+        "relevance": 6,
+        "alt": "",
+        "tags": "",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "men-bata-formal-shoes",
+        "title": "Bata Men Formal Lace-up Shoes",
+        "category": "Men",
+        "brand": "Bata",
+        "gender": "Men",
+        "subcategory": "Footwear"
+      },
+      "candidate": {
+        "title": "Alden Boot",
+        "description": "\"Alden Boot\" by Menswear Market is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/5551/13949494376_ca3edea03a_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/85546319@N04/13949494376",
+        "source": "Openverse (flickr)",
+        "creator": "Menswear Market",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 892,
+        "relevance": 6,
+        "alt": "",
+        "tags": "alden mens ralphlauren shoes casual classic couple together elegant fashion foot footwear formalwear isolated kind lace tie leather rubberize shining shoe sneakers sole two wear",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "men-puma-smashic-sneakers",
+        "title": "Puma Smashic Casual Sneakers",
+        "category": "Men",
+        "brand": "Puma",
+        "gender": "Men",
+        "subcategory": "Footwear"
+      },
+      "candidate": {
+        "title": "Alden Boot",
+        "description": "\"Alden Boot\" by Menswear Market is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/5551/13949494376_ca3edea03a_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/85546319@N04/13949494376",
+        "source": "Openverse (flickr)",
+        "creator": "Menswear Market",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 892,
+        "relevance": 6,
+        "alt": "",
+        "tags": "alden mens ralphlauren shoes casual classic couple together elegant fashion foot footwear formalwear isolated kind lace tie leather rubberize shining shoe sneakers sole two wear",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "men-noise-colorfit-pulse-4",
+        "title": "Noise ColorFit Pulse 4 Smartwatch",
+        "category": "Men",
+        "brand": "Noise",
+        "gender": "Men",
+        "subcategory": "Watches"
+      },
+      "candidate": {
+        "title": "World's Watch over Time",
+        "description": "\"World's Watch over Time\" by Thoth, God of Knowledge is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/2752/4179614841_2e99e03e4e_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/62025628@N00/4179614841",
+        "source": "Openverse (flickr)",
+        "creator": "Thoth, God of Knowledge",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 684,
+        "height": 1024,
+        "relevance": 4,
+        "alt": "",
+        "tags": "1900s 1918 1919 23and19 ad ads advertisement advertising antique art british business canada canadiannavy chronometer clock coatofarms craft deco digest empire expedition fame globe gold government heirloom hisandhers honor horological illustrated illustration jewel jeweler literary magazine masterpiece mechanical naval navy newspaper old one personification pocketwatch polar product railroad railroadtime railway riverside signal size smoke survey time timepiece topographical tradition train trains transcontinental treasure vanguard victory vintage waltham war watch world worldwar1 wristwatch ww1 art business desktop engraving illustration paper people print text vintage",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "women-biba-printed-saree",
+        "title": "Biba Printed Art Silk Saree",
+        "category": "Women",
+        "brand": "Biba",
+        "gender": "Women",
+        "subcategory": "Sarees"
+      },
+      "candidate": {
+        "title": "woman : pray for the wind, wallpaper calendar for november 2010",
+        "description": "\"woman : pray for the wind, wallpaper calendar for november 2010\" by nevil zaveri (thank you for 20+M views:) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/4130/4837528249_307a6663c6_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/43109416@N00/4837528249",
+        "source": "Openverse (flickr)",
+        "creator": "nevil zaveri (thank you for 20+M views:)",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 720,
+        "relevance": 5,
+        "alt": "",
+        "tags": "2010 bhaat blog calendar ceremony color colors colours desktop download festival free gujarat gujrat image india medharbhaat month navratri navsari nevil nevilzaveri norta november orange people photo photograph photographer photographs photography photos portrait prayer praying religion religious rituals saffron saree stock stockimages wallpaper wind woman women worship zaveri adult child horizontal illustration people sports fan woman",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "women-libas-chiffon-saree",
+        "title": "Libas Floral Chiffon Saree",
+        "category": "Women",
+        "brand": "Libas",
+        "gender": "Women",
+        "subcategory": "Sarees"
+      },
+      "candidate": {
+        "title": "woman : pray for the wind, wallpaper calendar for november 2010",
+        "description": "\"woman : pray for the wind, wallpaper calendar for november 2010\" by nevil zaveri (thank you for 20+M views:) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/4130/4837528249_307a6663c6_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/43109416@N00/4837528249",
+        "source": "Openverse (flickr)",
+        "creator": "nevil zaveri (thank you for 20+M views:)",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 720,
+        "relevance": 5,
+        "alt": "",
+        "tags": "2010 bhaat blog calendar ceremony color colors colours desktop download festival free gujarat gujrat image india medharbhaat month navratri navsari nevil nevilzaveri norta november orange people photo photograph photographer photographs photography photos portrait prayer praying religion religious rituals saffron saree stock stockimages wallpaper wind woman women worship zaveri adult child horizontal illustration people sports fan woman",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "women-bata-sandals",
+        "title": "Bata Comfit Women Casual Sandals",
+        "category": "Women",
+        "brand": "Bata",
+        "gender": "Women",
+        "subcategory": "Footwear"
+      },
+      "candidate": {
+        "title": "Nike Air Max 95 Venti Womens White Volt Ntr Grey Light Chrcl",
+        "description": "\"Nike Air Max 95 Venti Womens White Volt Ntr Grey Light Chrcl\" by buyeasyshop.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/5304/5612727832_54eb1db976.jpg",
+        "landing_url": "https://www.flickr.com/photos/61617080@N05/5612727832",
+        "source": "Openverse (flickr)",
+        "creator": "buyeasyshop.com",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 500,
+        "height": 366,
+        "relevance": 5,
+        "alt": "",
+        "tags": "airmax95 nikeairmax95 nikeventiwomens casual couple together desktop fashion foot footwear isolated leather shoe wear",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "women-campus-chunky-sneakers",
+        "title": "Campus Women Chunky Casual Sneakers",
+        "category": "Women",
+        "brand": "Campus",
+        "gender": "Women",
+        "subcategory": "Footwear"
+      },
+      "candidate": {
+        "title": "Nike Air Max 95 Venti Womens White Volt Ntr Grey Light Chrcl",
+        "description": "\"Nike Air Max 95 Venti Womens White Volt Ntr Grey Light Chrcl\" by buyeasyshop.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/5304/5612727832_54eb1db976.jpg",
+        "landing_url": "https://www.flickr.com/photos/61617080@N05/5612727832",
+        "source": "Openverse (flickr)",
+        "creator": "buyeasyshop.com",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 500,
+        "height": 366,
+        "relevance": 5,
+        "alt": "",
+        "tags": "airmax95 nikeairmax95 nikeventiwomens casual couple together desktop fashion foot footwear isolated leather shoe wear",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "women-baggit-handbag",
+        "title": "Baggit Faux Leather Shoulder Bag",
+        "category": "Women",
+        "brand": "Baggit",
+        "gender": "Women",
+        "subcategory": "Handbags"
+      },
+      "candidate": {
+        "title": "Two young women stand by a fence",
+        "description": "\"Two young women stand by a fence\" by simpleinsomnia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/1638/25131689814_0c8ca7a3b5_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/95329455@N02/25131689814",
+        "source": "Openverse (flickr)",
+        "creator": "simpleinsomnia",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 813,
+        "relevance": 4,
+        "alt": "",
+        "tags": "antique black blackdress blackwhite dress fence found foundphotograph handbag monochrome old photograph purse snapshot vernacular vintage white woman young youngwoman",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "women-giva-stud-earrings",
+        "title": "Giva Silver-plated Stud Earrings",
+        "category": "Women",
+        "brand": "Giva",
+        "gender": "Women",
+        "subcategory": "Jewellery"
+      },
+      "candidate": {
+        "title": "great show, amarsagar jaisalmer",
+        "description": "\"great show, amarsagar jaisalmer\" by nevil zaveri (thank you for 20+M views:) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/121/316524619_ddf142b216.jpg",
+        "landing_url": "https://www.flickr.com/photos/43109416@N00/316524619",
+        "source": "Openverse (flickr)",
+        "creator": "nevil zaveri (thank you for 20+M views:)",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 500,
+        "height": 375,
+        "relevance": 6,
+        "alt": "",
+        "tags": "amarsagar bangles blog color documentary earrings face gold image india islam islamic jaisalmer jewelry labour muslim myfav necklace nevil nevilzaveri nosering ornaments people photo photograph photographer photographs photography photos portrait rajasthan rural silver stock stockimages village woman women worker zaveri adult child girl jewelry one people portrait street tribe wear woman",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "women-voylla-jewellery-set",
+        "title": "Voylla Gold-tone Jewellery Set",
+        "category": "Women",
+        "brand": "Voylla",
+        "gender": "Women",
+        "subcategory": "Jewellery"
+      },
+      "candidate": {
+        "title": "Gold Crystal Earrings 1",
+        "description": "\"Gold Crystal Earrings 1\" by TinyApartmentCrafts is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/5081/5281727608_dd3dc5a014_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/7573128@N06/5281727608",
+        "source": "Openverse (flickr)",
+        "creator": "TinyApartmentCrafts",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 872,
+        "relevance": 6,
+        "alt": "",
+        "tags": "crystal earring gold jewellery swarovski",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "kids-bata-school-shoes",
+        "title": "Bata Kids School Shoes",
+        "category": "Kids",
+        "brand": "Bata",
+        "gender": "Kids",
+        "subcategory": "Footwear"
+      },
+      "candidate": {
+        "title": "Childrens Shoes",
+        "description": "\"Childrens Shoes\" by happyfeet34 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/7006/6593796397_17398e6deb_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/71371733@N03/6593796397",
+        "source": "Openverse (flickr)",
+        "creator": "happyfeet34",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 720,
+        "relevance": 5,
+        "alt": "",
+        "tags": "childrensshoes kidsshoes casual choice classic couple together elegant fashion foot footwear isolated lace tie leather rubberize shining shoe shoelace sneakers sole two wear",
+        "match_type": "generic"
+      }
+    },
+    {
+      "product": {
+        "id": "kids-puma-smash-sneakers",
+        "title": "Puma Kids Smash Sneakers",
+        "category": "Kids",
+        "brand": "Puma",
+        "gender": "Kids",
+        "subcategory": "Footwear"
+      },
+      "candidate": {
+        "title": "Childrens Shoes",
+        "description": "\"Childrens Shoes\" by happyfeet34 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+        "url": "https://live.staticflickr.com/7006/6593796397_17398e6deb_b.jpg",
+        "landing_url": "https://www.flickr.com/photos/71371733@N03/6593796397",
+        "source": "Openverse (flickr)",
+        "creator": "happyfeet34",
+        "license": "by",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 720,
+        "relevance": 5,
+        "alt": "",
+        "tags": "childrensshoes kidsshoes casual choice classic couple together elegant fashion foot footwear isolated lace tie leather rubberize shining shoe shoelace sneakers sole two wear",
+        "match_type": "generic"
+      }
+    }
+  ],
+  "not_found": [
+    {
+      "id": "m-redmi-a4-5g",
+      "title": "Redmi A4 5G 4GB/64GB",
+      "category": "Mobiles",
+      "brand": "Redmi",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-realme-narzo-n61",
+      "title": "realme Narzo N61 4GB/64GB",
+      "category": "Mobiles",
+      "brand": "realme",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-poco-c75",
+      "title": "POCO C75 5G 4GB/64GB",
+      "category": "Mobiles",
+      "brand": "POCO",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-motorola-g35",
+      "title": "Motorola G35 5G 4GB/128GB",
+      "category": "Mobiles",
+      "brand": "Motorola",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-samsung-m15",
+      "title": "Samsung Galaxy M15 5G 4GB/128GB",
+      "category": "Mobiles",
+      "brand": "Samsung",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-iqoo-z9-lite",
+      "title": "iQOO Z9 Lite 5G 4GB/128GB",
+      "category": "Mobiles",
+      "brand": "iQOO",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-lava-blaze-3",
+      "title": "Lava Blaze 3 5G 6GB/128GB",
+      "category": "Mobiles",
+      "brand": "Lava",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "m-redmi-13c",
+      "title": "Redmi 13C 5G 4GB/128GB",
+      "category": "Mobiles",
+      "brand": "Redmi",
+      "gender": "",
+      "subcategory": "Smartphones"
+    },
+    {
+      "id": "l-lenovo-ideapad-slim-3",
+      "title": "Lenovo IdeaPad Slim 3 8GB/512GB",
+      "category": "Laptops",
+      "brand": "Lenovo",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-acer-aspire-lite",
+      "title": "Acer Aspire Lite 8GB/512GB",
+      "category": "Laptops",
+      "brand": "Acer",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-asus-vivobook-go-15",
+      "title": "ASUS Vivobook Go 15 8GB/512GB",
+      "category": "Laptops",
+      "brand": "ASUS",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-hp-15s",
+      "title": "HP 15s Laptop Core i3 8GB/512GB",
+      "category": "Laptops",
+      "brand": "HP",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-dell-inspiron-15",
+      "title": "Dell Inspiron 15 8GB/512GB",
+      "category": "Laptops",
+      "brand": "Dell",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "l-lenovo-v15",
+      "title": "Lenovo V15 8GB/512GB",
+      "category": "Laptops",
+      "brand": "Lenovo",
+      "gender": "",
+      "subcategory": "Student laptops"
+    },
+    {
+      "id": "men-hrx-dryfit-tee",
+      "title": "HRX Rapid-Dry Training T-shirt",
+      "category": "Men",
+      "brand": "HRX",
+      "gender": "Men",
+      "subcategory": "T-shirts"
+    },
+    {
+      "id": "men-peter-england-shirt",
+      "title": "Peter England Checked Casual Shirt",
+      "category": "Men",
+      "brand": "Peter England",
+      "gender": "Men",
+      "subcategory": "Shirts"
+    },
+    {
+      "id": "men-roadster-shirt",
+      "title": "Roadster Slim Fit Casual Shirt",
+      "category": "Men",
+      "brand": "Roadster",
+      "gender": "Men",
+      "subcategory": "Shirts"
+    },
+    {
+      "id": "men-allen-solly-shirt",
+      "title": "Allen Solly Solid Cotton Shirt",
+      "category": "Men",
+      "brand": "Allen Solly",
+      "gender": "Men",
+      "subcategory": "Shirts"
+    },
+    {
+      "id": "men-roadster-cargo-pants",
+      "title": "Roadster Cotton Cargo Trousers",
+      "category": "Men",
+      "brand": "Roadster",
+      "gender": "Men",
+      "subcategory": "Trousers and Cargos"
+    },
+    {
+      "id": "men-hrx-cargo-joggers",
+      "title": "HRX Cotton Cargo Joggers",
+      "category": "Men",
+      "brand": "HRX",
+      "gender": "Men",
+      "subcategory": "Trousers and Cargos"
+    },
+    {
+      "id": "men-allen-solly-chinos",
+      "title": "Allen Solly Slim Fit Chinos",
+      "category": "Men",
+      "brand": "Allen Solly",
+      "gender": "Men",
+      "subcategory": "Trousers and Cargos"
+    },
+    {
+      "id": "men-manyavar-kurta",
+      "title": "Manyavar Cotton Blend Straight Kurta",
+      "category": "Men",
+      "brand": "Manyavar",
+      "gender": "Men",
+      "subcategory": "Ethnic Wear"
+    },
+    {
+      "id": "men-fabindia-kurta",
+      "title": "Fabindia Printed Cotton Kurta",
+      "category": "Men",
+      "brand": "Fabindia",
+      "gender": "Men",
+      "subcategory": "Ethnic Wear"
+    },
+    {
+      "id": "men-wildcraft-backpack",
+      "title": "Wildcraft Everyday Backpack",
+      "category": "Men",
+      "brand": "Wildcraft",
+      "gender": "Men",
+      "subcategory": "Bags"
+    },
+    {
+      "id": "men-skybags-backpack",
+      "title": "Skybags Urban Backpack",
+      "category": "Men",
+      "brand": "Skybags",
+      "gender": "Men",
+      "subcategory": "Bags"
+    },
+    {
+      "id": "women-w-cotton-kurta",
+      "title": "W Women Straight Cotton Kurta",
+      "category": "Women",
+      "brand": "W",
+      "gender": "Women",
+      "subcategory": "Kurtas and Kurta Sets"
+    },
+    {
+      "id": "women-biba-printed-kurta",
+      "title": "Biba Printed Straight Kurta",
+      "category": "Women",
+      "brand": "Biba",
+      "gender": "Women",
+      "subcategory": "Kurtas and Kurta Sets"
+    },
+    {
+      "id": "women-max-cotton-tee",
+      "title": "Max Women Cotton Crew-neck T-shirt",
+      "category": "Women",
+      "brand": "Max",
+      "gender": "Women",
+      "subcategory": "Tops and Tees"
+    },
+    {
+      "id": "women-roadster-oversized-tee",
+      "title": "Roadster Oversized Graphic T-shirt",
+      "category": "Women",
+      "brand": "Roadster",
+      "gender": "Women",
+      "subcategory": "Tops and Tees"
+    },
+    {
+      "id": "women-allen-solly-polo",
+      "title": "Allen Solly Women Cotton Polo T-shirt",
+      "category": "Women",
+      "brand": "Allen Solly",
+      "gender": "Women",
+      "subcategory": "Tops and Tees"
+    },
+    {
+      "id": "women-roadster-wide-jeans",
+      "title": "Roadster Wide-leg High-rise Jeans",
+      "category": "Women",
+      "brand": "Roadster",
+      "gender": "Women",
+      "subcategory": "Jeans and Palazzos"
+    },
+    {
+      "id": "women-biba-palazzo",
+      "title": "Biba Printed Rayon Palazzo Pants",
+      "category": "Women",
+      "brand": "Biba",
+      "gender": "Women",
+      "subcategory": "Jeans and Palazzos"
+    },
+    {
+      "id": "women-w-palazzo",
+      "title": "W Women Cotton Wide-leg Palazzos",
+      "category": "Women",
+      "brand": "W",
+      "gender": "Women",
+      "subcategory": "Jeans and Palazzos"
+    },
+    {
+      "id": "women-libas-coord",
+      "title": "Libas Printed Cotton Co-ord Set",
+      "category": "Women",
+      "brand": "Libas",
+      "gender": "Women",
+      "subcategory": "Co-ord Sets"
+    },
+    {
+      "id": "women-biba-coord",
+      "title": "Biba Cotton Kurta Co-ord Set",
+      "category": "Women",
+      "brand": "Biba",
+      "gender": "Women",
+      "subcategory": "Co-ord Sets"
+    },
+    {
+      "id": "women-max-coord",
+      "title": "Max Women Textured Co-ord Set",
+      "category": "Women",
+      "brand": "Max",
+      "gender": "Women",
+      "subcategory": "Co-ord Sets"
+    },
+    {
+      "id": "kids-max-boys-tee",
+      "title": "Max Kids Boys Cotton Graphic T-shirt",
+      "category": "Kids",
+      "brand": "Max",
+      "gender": "Kids",
+      "subcategory": "Boys Wear"
+    },
+    {
+      "id": "kids-allen-solly-junior-shirt",
+      "title": "Allen Solly Junior Boys Checked Shirt",
+      "category": "Kids",
+      "brand": "Allen Solly",
+      "gender": "Kids",
+      "subcategory": "Boys Wear"
+    },
+    {
+      "id": "kids-hopscotch-boys-kurta",
+      "title": "Hopscotch Boys Printed Cotton Kurta",
+      "category": "Kids",
+      "brand": "Hopscotch",
+      "gender": "Kids",
+      "subcategory": "Boys Wear"
+    },
+    {
+      "id": "kids-mothercare-joggers",
+      "title": "Mothercare Boys Cotton Joggers",
+      "category": "Kids",
+      "brand": "Mothercare",
+      "gender": "Kids",
+      "subcategory": "Boys Wear"
+    },
+    {
+      "id": "kids-max-girls-dress",
+      "title": "Max Girls Floral Cotton Dress",
+      "category": "Kids",
+      "brand": "Max",
+      "gender": "Kids",
+      "subcategory": "Girls Wear"
+    },
+    {
+      "id": "kids-hopscotch-girls-frock",
+      "title": "Hopscotch Girls Party Frock",
+      "category": "Kids",
+      "brand": "Hopscotch",
+      "gender": "Kids",
+      "subcategory": "Girls Wear"
+    },
+    {
+      "id": "kids-biba-girls-kurta",
+      "title": "Biba Girls Printed Kurta Set",
+      "category": "Kids",
+      "brand": "Biba",
+      "gender": "Kids",
+      "subcategory": "Girls Wear"
+    },
+    {
+      "id": "kids-babyhug-leggings",
+      "title": "Babyhug Girls Cotton Leggings Pack of 2",
+      "category": "Kids",
+      "brand": "Babyhug",
+      "gender": "Kids",
+      "subcategory": "Girls Wear"
+    },
+    {
+      "id": "kids-skybags-school-backpack",
+      "title": "Skybags Kids School Backpack",
+      "category": "Kids",
+      "brand": "Skybags",
+      "gender": "Kids",
+      "subcategory": "School Bags"
+    },
+    {
+      "id": "kids-safari-school-bag",
+      "title": "Safari Small School Backpack",
+      "category": "Kids",
+      "brand": "Safari",
+      "gender": "Kids",
+      "subcategory": "School Bags"
+    },
+    {
+      "id": "kids-wildcraft-backpack",
+      "title": "Wildcraft Kids Daypack",
+      "category": "Kids",
+      "brand": "Wildcraft",
+      "gender": "Kids",
+      "subcategory": "School Bags"
+    },
+    {
+      "id": "kids-american-tourister-bag",
+      "title": "American Tourister Kids School Bag",
+      "category": "Kids",
+      "brand": "American Tourister",
+      "gender": "Kids",
+      "subcategory": "School Bags"
+    },
+    {
+      "id": "kids-campus-running-shoes",
+      "title": "Campus Kids Running Shoes",
+      "category": "Kids",
+      "brand": "Campus",
+      "gender": "Kids",
+      "subcategory": "Footwear"
+    }
+  ]
+}

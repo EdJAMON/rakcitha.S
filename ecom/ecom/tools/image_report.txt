@@ -1,0 +1,147 @@
+EXACT MATCH FOUND (brand and model)
+
+GENERIC PHOTO USED (same product type; not an exact brand/model match)
+men-roadster-graphic-tee | Roadster Oversized Graphic Cotton T-shirt | Openverse (flickr) | by | https://www.flickr.com/photos/45802332@N00/2860455191
+men-allen-solly-polo | Allen Solly Cotton Polo T-shirt | Openverse (flickr) | by | https://www.flickr.com/photos/45802332@N00/2860455191
+men-roadster-baggy-jeans | Roadster Relaxed Fit Baggy Jeans | Openverse (flickr) | by-sa | https://www.flickr.com/photos/73159597@N03/13378180513
+men-wrangler-straight-jeans | Wrangler Regular Fit Straight Jeans | Openverse (flickr) | by-sa | https://www.flickr.com/photos/73159597@N03/13378180513
+men-lee-tapered-jeans | Lee Tapered Fit Denim Jeans | Openverse (flickr) | by-sa | https://www.flickr.com/photos/73159597@N03/13378180513
+men-bata-formal-shoes | Bata Men Formal Lace-up Shoes | Openverse (flickr) | by | https://www.flickr.com/photos/85546319@N04/13949494376
+men-puma-smashic-sneakers | Puma Smashic Casual Sneakers | Openverse (flickr) | by | https://www.flickr.com/photos/85546319@N04/13949494376
+men-noise-colorfit-pulse-4 | Noise ColorFit Pulse 4 Smartwatch | Openverse (flickr) | by | https://www.flickr.com/photos/62025628@N00/4179614841
+women-biba-printed-saree | Biba Printed Art Silk Saree | Openverse (flickr) | by | https://www.flickr.com/photos/43109416@N00/4837528249
+women-libas-chiffon-saree | Libas Floral Chiffon Saree | Openverse (flickr) | by | https://www.flickr.com/photos/43109416@N00/4837528249
+women-bata-sandals | Bata Comfit Women Casual Sandals | Openverse (flickr) | by | https://www.flickr.com/photos/61617080@N05/5612727832
+women-campus-chunky-sneakers | Campus Women Chunky Casual Sneakers | Openverse (flickr) | by | https://www.flickr.com/photos/61617080@N05/5612727832
+women-baggit-handbag | Baggit Faux Leather Shoulder Bag | Openverse (flickr) | by | https://www.flickr.com/photos/95329455@N02/25131689814
+women-giva-stud-earrings | Giva Silver-plated Stud Earrings | Openverse (flickr) | by | https://www.flickr.com/photos/43109416@N00/316524619
+women-voylla-jewellery-set | Voylla Gold-tone Jewellery Set | Openverse (flickr) | by | https://www.flickr.com/photos/7573128@N06/5281727608
+kids-bata-school-shoes | Bata Kids School Shoes | Openverse (flickr) | by | https://www.flickr.com/photos/71371733@N03/6593796397
+kids-puma-smash-sneakers | Puma Kids Smash Sneakers | Openverse (flickr) | by | https://www.flickr.com/photos/71371733@N03/6593796397
+
+NOT FOUND
+m-redmi-a4-5g | Redmi A4 5G 4GB/64GB
+m-realme-narzo-n61 | realme Narzo N61 4GB/64GB
+m-poco-c75 | POCO C75 5G 4GB/64GB
+m-motorola-g35 | Motorola G35 5G 4GB/128GB
+m-samsung-m15 | Samsung Galaxy M15 5G 4GB/128GB
+m-iqoo-z9-lite | iQOO Z9 Lite 5G 4GB/128GB
+m-lava-blaze-3 | Lava Blaze 3 5G 6GB/128GB
+m-redmi-13c | Redmi 13C 5G 4GB/128GB
+l-lenovo-ideapad-slim-3 | Lenovo IdeaPad Slim 3 8GB/512GB
+l-acer-aspire-lite | Acer Aspire Lite 8GB/512GB
+l-asus-vivobook-go-15 | ASUS Vivobook Go 15 8GB/512GB
+l-hp-15s | HP 15s Laptop Core i3 8GB/512GB
+l-dell-inspiron-15 | Dell Inspiron 15 8GB/512GB
+l-lenovo-v15 | Lenovo V15 8GB/512GB
+men-hrx-dryfit-tee | HRX Rapid-Dry Training T-shirt
+men-peter-england-shirt | Peter England Checked Casual Shirt
+men-roadster-shirt | Roadster Slim Fit Casual Shirt
+men-allen-solly-shirt | Allen Solly Solid Cotton Shirt
+men-roadster-cargo-pants | Roadster Cotton Cargo Trousers
+men-hrx-cargo-joggers | HRX Cotton Cargo Joggers
+men-allen-solly-chinos | Allen Solly Slim Fit Chinos
+men-manyavar-kurta | Manyavar Cotton Blend Straight Kurta
+men-fabindia-kurta | Fabindia Printed Cotton Kurta
+men-wildcraft-backpack | Wildcraft Everyday Backpack
+men-skybags-backpack | Skybags Urban Backpack
+women-w-cotton-kurta | W Women Straight Cotton Kurta
+women-biba-printed-kurta | Biba Printed Straight Kurta
+women-max-cotton-tee | Max Women Cotton Crew-neck T-shirt
+women-roadster-oversized-tee | Roadster Oversized Graphic T-shirt
+women-allen-solly-polo | Allen Solly Women Cotton Polo T-shirt
+women-roadster-wide-jeans | Roadster Wide-leg High-rise Jeans
+women-biba-palazzo | Biba Printed Rayon Palazzo Pants
+women-w-palazzo | W Women Cotton Wide-leg Palazzos
+women-libas-coord | Libas Printed Cotton Co-ord Set
+women-biba-coord | Biba Cotton Kurta Co-ord Set
+women-max-coord | Max Women Textured Co-ord Set
+kids-max-boys-tee | Max Kids Boys Cotton Graphic T-shirt
+kids-allen-solly-junior-shirt | Allen Solly Junior Boys Checked Shirt
+kids-hopscotch-boys-kurta | Hopscotch Boys Printed Cotton Kurta
+kids-mothercare-joggers | Mothercare Boys Cotton Joggers
+kids-max-girls-dress | Max Girls Floral Cotton Dress
+kids-hopscotch-girls-frock | Hopscotch Girls Party Frock
+kids-biba-girls-kurta | Biba Girls Printed Kurta Set
+kids-babyhug-leggings | Babyhug Girls Cotton Leggings Pack of 2
+kids-skybags-school-backpack | Skybags Kids School Backpack
+kids-safari-school-bag | Safari Small School Backpack
+kids-wildcraft-backpack | Wildcraft Kids Daypack
+kids-american-tourister-bag | American Tourister Kids School Bag
+kids-campus-running-shoes | Campus Kids Running Shoes
+kids-liberty-school-shoes | Liberty Kids School Shoes
+kids-funskool-building-blocks | Funskool Building Blocks Set
+kids-funskool-ring-toss | Funskool Ring Toss Game
+kids-hot-wheels-five-pack | Hot Wheels Basic Cars 5-Pack
+kids-lego-classic-bricks | LEGO Classic Bricks and Animals Set
+el-boat-airdopes-141 | boAt Airdopes 141 Bluetooth Earbuds
+el-boat-bassheads-100 | boAt BassHeads 100 Wired Earphones
+el-noise-buds-vs102 | Noise Buds VS102 Earbuds
+el-boat-stone-352 | boAt Stone 352 Bluetooth Speaker
+el-ambrane-power-bank | Ambrane 10000mAh Power Bank
+el-portronics-mobile-stand | Portronics Adjustable Mobile Stand
+el-sandisk-microsd-128 | SanDisk Ultra microSDXC 128GB
+el-tp-link-tapo-c100 | TP-Link Tapo C100 Wi-Fi Camera
+el-logitech-m171 | Logitech M171 Wireless Mouse
+el-jbl-c100si | JBL C100SI Wired Earphones
+home-nilkamal-chair | Nilkamal High-back Plastic Chair
+home-ikea-marius-stool | IKEA MARIUS Stool
+home-ikea-lack-table | IKEA LACK Side Table
+home-godrej-shoe-rack | Godrej Interio 3-tier Shoe Rack
+home-wakefit-pillow | Wakefit Memory Foam Pillow
+home-cello-storage-basket | Cello Multipurpose Storage Basket
+home-milton-water-jug | Milton Plastic Water Jug 2L
+home-ikea-kuggis-box | IKEA KUGGIS Storage Box
+home-cello-folding-stool | Cello Folding Step Stool
+kitchen-prestige-induction | Prestige PIC 3.0 V3 Induction Cooktop
+kitchen-milton-flask | Milton Thermosteel Flask 500ml
+kitchen-cello-lunchbox | Cello Insulated Lunch Box
+kitchen-prestige-pressure-cooker | Prestige Popular Aluminium Pressure Cooker 3L
+kitchen-hawkins-futura-pan | Hawkins Futura Nonstick Frying Pan
+kitchen-borosil-bowl-set | Borosil Glass Bowl Set
+kitchen-butterfly-gas-stove | Butterfly Smart Glass 3-burner Gas Stove
+kitchen-pigeon-kettle | Pigeon Electric Kettle 1.5L
+kitchen-wonderchef-nutriblend | Wonderchef Nutri-blend Mixer Blender
+book-ncert-maths-10 | Mathematics Textbook Class 10
+book-ncert-science-10 | Science Textbook Class 10
+book-ncert-physics-11 | Physics Textbook Class 11 Part I
+book-oxford-student-dictionary | Oxford Student Dictionary
+book-atomic-habits | Atomic Habits by James Clear
+book-psychology-money | The Psychology of Money by Morgan Housel
+book-ikigai | Ikigai by Hector Garcia and Francesc Miralles
+book-alchemist | The Alchemist by Paulo Coelho
+book-objective-english | Objective General English by S. P. Bakshi
+book-quantitative-aptitude | Quantitative Aptitude by R. S. Aggarwal
+sport-nivia-football | Nivia Storm Football
+sport-cosco-basketball | Cosco Basketball
+sport-domyos-yoga-mat | Decathlon Domyos Yoga Mat
+sport-boldfit-resistance-bands | Boldfit Resistance Bands Set
+sport-kipsta-training-football | Decathlon Kipsta Training Football
+sport-domyos-skipping-rope | Decathlon Domyos Skipping Rope
+sport-nivia-volleyball | Nivia Volleyball
+sport-sg-cricket-gloves | SG Cricket Batting Gloves
+beauty-himalaya-neem-facewash | Himalaya Purifying Neem Face Wash 150ml
+beauty-nivea-soft-cream | Nivea Soft Moisturizer 100ml
+beauty-lakme-9to5-lipcolor | Lakme 9 to 5 Primer + Matte Lip Color
+beauty-maybelline-colossal-kajal | Maybelline Colossal Kajal
+beauty-mamaearth-onion-hair-oil | Mamaearth Onion Hair Oil 150ml
+beauty-minimalist-salicylic-serum | Minimalist 2% Salicylic Acid Face Serum
+beauty-plum-green-tea-toner | Plum Green Tea Alcohol-free Toner
+beauty-dove-daily-shine-shampoo | Dove Daily Shine Shampoo 340ml
+beauty-philips-bikini-trimmer | Philips Essential Bikini Trimmer HP6306/00
+beauty-beardo-charcoal-facewash | Beardo Activated Charcoal Face Wash
+grocery-tata-sampann-toor-dal | Tata Sampann Toor Dal 1kg
+grocery-aashirvaad-atta | Aashirvaad Whole Wheat Atta 5kg
+grocery-fortune-sunlite-oil | Fortune Sunlite Sunflower Oil 1L
+grocery-tata-tea-premium | Tata Tea Premium 500g
+grocery-amul-taaza-milk | Amul Taaza Toned Milk 1L
+grocery-parle-g-gold | Parle-G Gold Biscuits 1kg
+grocery-britannia-good-day | Britannia Good Day Cashew 600g
+grocery-maggi-noodles | Maggi 2-Minute Noodles Pack of 12
+grocery-tata-salt | Tata Salt 1kg
+grocery-mtr-paneer-masala | MTR Paneer Butter Masala 300g
+
+Initial missing images: 137
+Exact matches saved: 0
+Generic photos saved: 17
+Still missing: 120

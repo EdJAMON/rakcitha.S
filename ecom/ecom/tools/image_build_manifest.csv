@@ -1,0 +1,67 @@
+﻿id,title,category,subcategory,gender,raw_photo,output,status
+s0,Redmi Note 11 6GB/128GB,Mobiles,Smartphones,,pexels-arifsyd15-5337378.jpg,images/s0.jpg,existing; left untouched
+s1,Samsung Galaxy M31 6GB/128GB,Mobiles,Smartphones,,pexels-darya-grey_owl-132130036-27377993.jpg,images/s1.jpg,existing; left untouched
+m-redmi-a4-5g,Redmi A4 5G 4GB/64GB,Mobiles,Smartphones,,pexels-luckysam-47261.jpg,images/m-redmi-a4-5g.jpg,created
+m-realme-narzo-n61,realme Narzo N61 4GB/64GB,Mobiles,Smartphones,,pexels-omale03-30639091.jpg,images/m-realme-narzo-n61.jpg,created
+m-poco-c75,POCO C75 5G 4GB/64GB,Mobiles,Smartphones,,pexels-zeleboba-33797540.jpg,images/m-poco-c75.jpg,created
+m-motorola-g35,Motorola G35 5G 4GB/128GB,Mobiles,Smartphones,,pexels-arifsyd15-5337378.jpg,images/m-motorola-g35.jpg,created
+m-samsung-m15,Samsung Galaxy M15 5G 4GB/128GB,Mobiles,Smartphones,,pexels-darya-grey_owl-132130036-27377993.jpg,images/m-samsung-m15.jpg,created
+m-iqoo-z9-lite,iQOO Z9 Lite 5G 4GB/128GB,Mobiles,Smartphones,,pexels-luckysam-47261.jpg,images/m-iqoo-z9-lite.jpg,created
+m-lava-blaze-3,Lava Blaze 3 5G 6GB/128GB,Mobiles,Smartphones,,pexels-omale03-30639091.jpg,images/m-lava-blaze-3.jpg,created
+m-redmi-13c,Redmi 13C 5G 4GB/128GB,Mobiles,Smartphones,,pexels-zeleboba-33797540.jpg,images/m-redmi-13c.jpg,created
+s2,HP 14s Laptop Core i3 8GB/512GB,Laptops,Student laptops,,pexels-anna-nekrashevich-8534160.jpg,images/s2.jpg,existing; left untouched
+s3,Dell Latitude E7450 Refurbished,Laptops,Refurbished laptops,,pexels-cottonbro-5474290.jpg,images/s3.jpg,existing; left untouched
+l-lenovo-ideapad-slim-3,Lenovo IdeaPad Slim 3 8GB/512GB,Laptops,Student laptops,,pexels-anna-nekrashevich-8534160.jpg,images/l-lenovo-ideapad-slim-3.jpg,created
+l-acer-aspire-lite,Acer Aspire Lite 8GB/512GB,Laptops,Student laptops,,pexels-cottonbro-5474290.jpg,images/l-acer-aspire-lite.jpg,created
+l-asus-vivobook-go-15,ASUS Vivobook Go 15 8GB/512GB,Laptops,Student laptops,,pexels-anna-nekrashevich-8534160.jpg,images/l-asus-vivobook-go-15.jpg,created
+l-hp-15s,HP 15s Laptop Core i3 8GB/512GB,Laptops,Student laptops,,pexels-cottonbro-5474290.jpg,images/l-hp-15s.jpg,created
+l-dell-inspiron-15,Dell Inspiron 15 8GB/512GB,Laptops,Student laptops,,pexels-anna-nekrashevich-8534160.jpg,images/l-dell-inspiron-15.jpg,created
+l-lenovo-v15,Lenovo V15 8GB/512GB,Laptops,Student laptops,,pexels-cottonbro-5474290.jpg,images/l-lenovo-v15.jpg,created
+men-roadster-graphic-tee,Roadster Oversized Graphic Cotton T-shirt,Men,T-shirts,Men,pexels-marlon-alves-2016519-8162656.jpg,images/men-roadster-graphic-tee.jpg,existing; left untouched
+men-hrx-dryfit-tee,HRX Rapid-Dry Training T-shirt,Men,T-shirts,Men,pexels-akmal-bintang-44055080-7415958.jpg,images/men-hrx-dryfit-tee.jpg,created
+men-allen-solly-polo,Allen Solly Cotton Polo T-shirt,Men,T-shirts,Men,pexels-marlon-alves-2016519-8162656.jpg,images/men-allen-solly-polo.jpg,existing; left untouched
+men-roadster-baggy-jeans,Roadster Relaxed Fit Baggy Jeans,Men,Jeans,Men,,images/men-roadster-baggy-jeans.jpg,existing; left untouched
+men-wrangler-straight-jeans,Wrangler Regular Fit Straight Jeans,Men,Jeans,Men,,images/men-wrangler-straight-jeans.jpg,existing; left untouched
+men-lee-tapered-jeans,Lee Tapered Fit Denim Jeans,Men,Jeans,Men,,images/men-lee-tapered-jeans.jpg,existing; left untouched
+men-campus-running-shoes,Campus Men Running Shoes,Men,Footwear,Men,,images/men-campus-running-shoes.jpg,existing; left untouched
+men-bata-formal-shoes,Bata Men Formal Lace-up Shoes,Men,Footwear,Men,,images/men-bata-formal-shoes.jpg,existing; left untouched
+men-puma-smashic-sneakers,Puma Smashic Casual Sneakers,Men,Footwear,Men,,images/men-puma-smashic-sneakers.jpg,existing; left untouched
+men-noise-colorfit-pulse-4,Noise ColorFit Pulse 4 Smartwatch,Men,Watches,Men,pexels-deise-elen-2149983761-31406895.jpg,images/men-noise-colorfit-pulse-4.jpg,existing; left untouched
+s4,Libas Printed Cotton Kurta Set,Women,Kurtas and Kurta Sets,Women,,images/s4.jpg,existing; left untouched
+women-biba-printed-saree,Biba Printed Art Silk Saree,Women,Sarees,Women,,images/women-biba-printed-saree.jpg,existing; left untouched
+women-libas-chiffon-saree,Libas Floral Chiffon Saree,Women,Sarees,Women,,images/women-libas-chiffon-saree.jpg,existing; left untouched
+women-max-cotton-tee,Max Women Cotton Crew-neck T-shirt,Women,Tops and Tees,Women,pexels-akmal-bintang-44055080-7415958.jpg,images/women-max-cotton-tee.jpg,created
+women-roadster-oversized-tee,Roadster Oversized Graphic T-shirt,Women,Tops and Tees,Women,pexels-marlon-alves-2016519-8162656.jpg,images/women-roadster-oversized-tee.jpg,created
+women-allen-solly-polo,Allen Solly Women Cotton Polo T-shirt,Women,Tops and Tees,Women,pexels-akmal-bintang-44055080-7415958.jpg,images/women-allen-solly-polo.jpg,created
+women-bata-sandals,Bata Comfit Women Casual Sandals,Women,Footwear,Women,,images/women-bata-sandals.jpg,existing; left untouched
+women-campus-chunky-sneakers,Campus Women Chunky Casual Sneakers,Women,Footwear,Women,,images/women-campus-chunky-sneakers.jpg,existing; left untouched
+s5,Lavie Everyday Tote Handbag,Women,Handbags,Women,,images/s5.jpg,existing; left untouched
+women-baggit-handbag,Baggit Faux Leather Shoulder Bag,Women,Handbags,Women,,images/women-baggit-handbag.jpg,existing; left untouched
+women-giva-stud-earrings,Giva Silver-plated Stud Earrings,Women,Jewellery,Women,,images/women-giva-stud-earrings.jpg,existing; left untouched
+women-voylla-jewellery-set,Voylla Gold-tone Jewellery Set,Women,Jewellery,Women,,images/women-voylla-jewellery-set.jpg,existing; left untouched
+kids-max-boys-tee,Max Kids Boys Cotton Graphic T-shirt,Kids,Boys Wear,Kids,pexels-marlon-alves-2016519-8162656.jpg,images/kids-max-boys-tee.jpg,created
+kids-bata-school-shoes,Bata Kids School Shoes,Kids,Footwear,Kids,,images/kids-bata-school-shoes.jpg,existing; left untouched
+kids-puma-smash-sneakers,Puma Kids Smash Sneakers,Kids,Footwear,Kids,,images/kids-puma-smash-sneakers.jpg,existing; left untouched
+el-boat-airdopes-141,boAt Airdopes 141 Bluetooth Earbuds,Electronics,Wireless earbuds,,pexels-japy-16240420.jpg,images/el-boat-airdopes-141.jpg,created
+el-boat-bassheads-100,boAt BassHeads 100 Wired Earphones,Electronics,Audio,,pexels-japy-16240420.jpg,images/el-boat-bassheads-100.jpg,created
+el-noise-buds-vs102,Noise Buds VS102 Earbuds,Electronics,Wireless earbuds,,pexels-japy-16240420.jpg,images/el-noise-buds-vs102.jpg,created
+el-jbl-c100si,JBL C100SI Wired Earphones,Electronics,Audio,,pexels-japy-16240420.jpg,images/el-jbl-c100si.jpg,created
+s6,Nilkamal Wooden Study Table,Home,Study furniture,,,images/s6.jpg,existing; left untouched
+s7,Pigeon Amaze Mixer Grinder 750W,Home & Kitchen,Mixer grinders,,pexels-luana-ribeiro-44057245-27009438.jpg,images/s7.jpg,existing; left untouched
+kitchen-prestige-induction,Prestige PIC 3.0 V3 Induction Cooktop,Home & Kitchen,Appliances,,pexels-nathanjhilton-19199230.jpg,images/kitchen-prestige-induction.jpg,created
+kitchen-wonderchef-nutriblend,Wonderchef Nutri-blend Mixer Blender,Home & Kitchen,Appliances,,pexels-luana-ribeiro-44057245-27009438.jpg,images/kitchen-wonderchef-nutriblend.jpg,created
+s8,Wings of Fire by A. P. J. Abdul Kalam,Books,Biographies,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/s8.jpg,existing; left untouched
+s9,Data Structures Using C by Reema Thareja,Books,Computer science,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/s9.jpg,existing; left untouched
+book-ncert-maths-10,Mathematics Textbook Class 10,Books,School textbooks,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-ncert-maths-10.jpg,created
+book-ncert-science-10,Science Textbook Class 10,Books,School textbooks,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-ncert-science-10.jpg,created
+book-ncert-physics-11,Physics Textbook Class 11 Part I,Books,School textbooks,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-ncert-physics-11.jpg,created
+book-oxford-student-dictionary,Oxford Student Dictionary,Books,Reference books,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-oxford-student-dictionary.jpg,created
+book-atomic-habits,Atomic Habits by James Clear,Books,Self-help,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-atomic-habits.jpg,created
+book-psychology-money,The Psychology of Money by Morgan Housel,Books,Finance,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-psychology-money.jpg,created
+book-ikigai,Ikigai by Hector Garcia and Francesc Miralles,Books,Self-help,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-ikigai.jpg,created
+book-alchemist,The Alchemist by Paulo Coelho,Books,Fiction,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-alchemist.jpg,created
+book-objective-english,Objective General English by S. P. Bakshi,Books,Exam preparation,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-objective-english.jpg,created
+book-quantitative-aptitude,Quantitative Aptitude by R. S. Aggarwal,Books,Exam preparation,,pexels-dlxmedia-hu-215591835-11911071.jpg,images/book-quantitative-aptitude.jpg,created
+s10,SG Kashmir Willow Cricket Bat,Sports,Cricket,,pexels-mir-burhan-859107805-35825595.jpg,images/s10.jpg,existing; left untouched
+s11,Cosco Badminton Racket Set with Shuttles,Sports,Badminton,,pexels-bharathkumar-5204828.jpg,images/s11.jpg,existing; left untouched
+beauty-philips-bikini-trimmer,Philips Essential Bikini Trimmer HP6306/00,Beauty & Personal Care,Personal care appliances,,pexels-cottonbro-3737800.jpg,images/beauty-philips-bikini-trimmer.jpg,created
