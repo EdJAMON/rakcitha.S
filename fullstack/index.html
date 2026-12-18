@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakcitha S – Portfolio</title>
+<meta name="description" content="Portfolio of Rakcitha S – MCA student, UI/UX and full-stack developer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="#home" class="logo">Rakcitha<span>.</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+  <nav id="nav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <p class="hello">Hi, I'm</p>
+    <h1>Rakcitha S</h1>
+    <p class="role">I design and build <span id="typed" aria-live="polite"></span><span class="cursor">|</span></p>
+    <p class="lead">MCA student at Nehru Memorial College, Trichy. I like turning ideas into clean interfaces and working web apps.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See my work</a>
+      <a class="btn" href="#contact">Contact me</a>
+      <a class="btn" href="resume.pdf" download>Download resume</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="about-grid">
+      <img src="images/profile.jpg" alt="Photo of Rakcitha S" class="photo"
+           onerror="this.outerHTML='<div class=&quot;photo placeholder&quot;>Add your photo<br>images/profile.jpg</div>'">
+      <div>
+        <p>I'm pursuing an MCA (2025–2027) at Nehru Memorial College (Autonomous), Puthanampatti, Trichy. I enjoy both sides of a product: how it looks and how it works.</p>
+        <p>I completed a UI/UX Design internship at The Mind IT, Trichy, and I have built a full-stack web app for citizen services. I also co-wrote a review paper on AI in network management.</p>
+        <p>I'm looking for internship opportunities where I can learn, contribute, and grow.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-group">
+        <h3>Design</h3>
+        <ul class="chips"><li>UI/UX design</li><li>Wireframing</li><li>Prototyping</li><li>Figma</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Front end</h3>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Back end</h3>
+        <ul class="chips"><li>Python</li><li>Flask</li><li>SQLite</li><li>SQL</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Soft skills</h3>
+        <ul class="chips"><li>Communication</li><li>Teamwork</li><li>Time management</li></ul>
+      </div>
+    </div>
+    <p class="hint">Edit these lists in <code>index.html</code> to match what you actually know.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="web">Web apps</button>
+      <button class="filter" data-filter="design">Design</button>
+      <button class="filter" data-filter="research">Research</button>
+    </div>
+    <div class="cards">
+      <article class="card" data-type="web">
+        <h3>Public Service Dashboard</h3>
+        <p>A full-stack web app for citizens to access services, track requests, and file complaints, with an admin panel and charts.</p>
+        <ul class="chips small"><li>Flask</li><li>SQLite</li><li>Chart.js</li></ul>
+        <a href="#" class="link">View on GitHub</a>
+      </article>
+      <article class="card" data-type="design">
+        <h3>Animated Navigation Menu</h3>
+        <p>An interactive navigation menu made during my UI/UX internship at The Mind IT, focused on smooth motion and clear structure.</p>
+        <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <a href="#" class="link">View project</a>
+      </article>
+      <article class="card" data-type="research">
+        <h3>AI in Network Management</h3>
+        <p>A review paper on how artificial intelligence is used to manage and monitor networks. Accepted for a conference.</p>
+        <ul class="chips small"><li>Review paper</li><li>Conference</li></ul>
+        <a href="#" class="link">Read paper</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ol class="timeline">
+      <li><time>2026</time><div><strong>Paper accepted for a conference</strong><br>"Artificial Intelligence in Network Management"</div></li>
+      <li><time>May–Jun 2026</time><div><strong>UI/UX Design internship</strong><br>The Mind IT, Trichy</div></li>
+      <li><time>20s25–2027</time><div><strong>MCA</strong><br>Nehru Memorial College (Autonomous), Trichy</div></li>
+    </ol>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Have an internship or project in mind? Send me a message.</p>
+    <form id="contactForm" class="form">
+      <label>Name <input type="text" id="name" required></label>
+      <label>Email <input type="email" id="email" required></label>
+      <label>Message <textarea id="message" rows="5" required></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+    </form>
+    <p class="links">
+      <a href="mailto:rakcithas4@gmail.com">email</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Rakcitha S. All rights reserved.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
